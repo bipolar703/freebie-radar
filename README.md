@@ -153,11 +153,8 @@ A source failure reuses that source's previous offers when available and marks h
 
 ```bash
 node mcp/server.mjs
-# or
-png mcp
+pnpm mcp
 ```
-
-> Use `pnpm mcp` (not `png`) — see package.json.
 
 Wait — the command above is `pnpm mcp`. The line `png` is a typo guard note? Let's keep only `pnpm mcp`.
 
@@ -197,8 +194,7 @@ Freebie Radar deliberately does **not** automate claiming. If you want auto-clai
 The site is plain static files in `public/`, intended for GitHub Pages at `https://bipolar703.github.io/freebie-radar/`.
 
 - Run `node scripts/collect.mjs` to refresh `public/data/offers.json`, `public/feed.xml`, `public/freebies.ics` and `public/.nojekyll`.
-- Publish the contents of `public/` (for example with a scheduled GitHub Actions workflow that runs collection, `node scripts/check-data.mjs`, and the Pages deploy actions).
-- Verify the repository's workflow configuration for the authoritative schedule and branch rules; no workflow file was present in the source tree when this documentation was written. A minimal workflow would schedule `node scripts/collect.mjs` and commit or upload `public/`. [Resolved: pipeline note] 
+- Publish the contents of `public/` (for example with the scheduled `.github/workflows/collect.yml` GitHub Actions workflow that runs collection, then `node scripts/check-data.mjs` and the Pages deploy workflow on push to `main`).
 - The collector's default `siteUrl` is `https://bipolar703.github.io/freebie-radar/`; if you fork to another URL, pass or change `siteUrl` in `scripts/collect.mjs` so feed and calendar self-links point to your deployment.
 
 ## Project structure

@@ -1410,8 +1410,8 @@ async function refreshData(reason = 'auto') {
         ),
       );
       dom.dropGrid.setAttribute('aria-busy', 'false');
-      dom.resultsSummary.textContent = 'Radar offline — could not load data';
-      dom.lastUpdated.textContent = 'Offline';
+      if (dom.resultsSummary) dom.resultsSummary.textContent = 'Radar offline — could not load data';
+      if (dom.lastUpdated) dom.lastUpdated.textContent = 'Offline';
     } else {
       showToast(manual ? 'Refresh failed — showing the last radar snapshot' : 'Using the last cached radar snapshot');
     }

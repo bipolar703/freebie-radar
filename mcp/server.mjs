@@ -9,32 +9,44 @@
  *
  * stdout is reserved for newline-delimited JSON-RPC. Logs go to stderr.
  * Data is read from --data <file>, $FREEBIE_RADAR_DATA, or ../public/data/offers.json.
+ * The dataset file is re-stat'ed before every tool call so edits are picked up
+ * without restarting the server.
  */
 import { createInterface } from 'node:readline';
 import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { computeStats, computeStatus, coarseDuration, detectSeason, HOUR_MS } from '../public/app/core.js';
+import { computeStats, computeStatus, detectSeason } from '../public/app/core.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_DATA_FILE = path.resolve(__dirname, '../public/data/offers.json');
 
 export const MODERN_PROTOCOL_VERSION = '2026-07-28';
 export const LEGACY_PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
-export const SERVER_INFO = { name: 'freebie-radar', version: '1.0.0', title: 'Freebie Radar' };
+export const SERVER_INFO = { name: 'freebie-radar', version: '1.0.0' };
 
-export const META_KEYS = {
-  protocolVersion: 'io.modelcontextprotocol/protocolVersion',
-  clientCapabilities: 'io.modelcontextprotocol/clientCapabilities',
-  clientInfo: 'io.modelcontextprotocol/clientInfo',
-  serverInfo: 'io.modelcontextprotocol/serverInfo',
-};
+const META_SERVER_INFO = 'io.modelcontextprotocol/serverInfo';
+const META_PROTOCOL = 'io.modelcontextprotocol/protocolVersion';
+const META_CAPS = 'io.modelcontextprotocol/clientCapabilities';
 
 const INSTRUCTIONS =
-  'Freebie Radar tracks live and upcoming free game offers across Epic Games Store, Steam, GOG, Amazon Games, itch.io, IndieGala, Fab and mobile stores, including seasonal mystery drops. Start with next_drop or season_summary, then list_freebies to browse. All timestamps are UTC. Freebie Radar is read-only: it never claims offers or handles credentials; share claimUrl so the user claims on the official store page.';
+  'Freebie Radar tracks live and upcoming free game offers across Epic Games Store, Steam, GOG, Amazon Games, itch.io and more, including seasonal mystery drops. Use search_offers to browse, get_offer for a single record, upcoming_drops for scheduled releases, get_stats for freshness and counts, and list_sources for source attribution. All timestamps are UTC. Freebie Radar is read-only: it never claims offers or handles credentials; share claimUrl so the user claims on the official store page.';
 
-export class ToolInputError extends Error {}
+export class ToolInputError extends Error {
+  constructor(message, details = []) {
+    super(message);
+    this.name = 'ToolInputError';
+    this.details = details;
+  }
+}
+
+export class NotFoundError extends Error {
+  constructor(message) {
+    super(message);
+    this.name = 'NotFoundError';
+  }
+}
 
 /* ----------------------------- tool definitions -------------------------- */
 
@@ -42,70 +54,74 @@ const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint
 
 export const TOOLS = [
   {
-    name: 'list_freebies',
-    title: 'List free offers',
+    name: 'search_offers',
+    title: 'Search free offers',
     description:
-      'List free game offers from the radar with filters and sorting. Defaults to live offers ending soonest. Returns compact offers with claimUrl, deadlines, worth and evidence sources.',
+      'Search and filter free game offers from the radar. Defaults to live offers ending soonest. Returns compact offers with claimUrl, worth and seasonal/mystery flags.',
     inputSchema: {
       type: 'object',
       additionalProperties: false,
       properties: {
         status: {
           type: 'string',
-          enum: ['live', 'upcoming', 'expired', 'active', 'all'],
+          enum: ['live', 'upcoming', 'expired', 'all'],
           default: 'live',
-          description: 'lifecycle filter; "active" = live + upcoming, "all" = everything',
+          description: 'lifecycle filter; "all" = everything',
         },
         type: { type: 'string', enum: ['game', 'dlc', 'loot', 'asset', 'playtest', 'other'] },
-        platform: { type: 'string', enum: ['pc', 'mobile', 'console', 'vr', 'other'], description: 'platform family' },
-        store: { type: 'string', minLength: 2, maxLength: 24, description: 'store key, e.g. epic, steam, gog, amazon, itch, indiegala, fab, mobile' },
+        platform: {
+          type: 'string',
+          enum: ['pc', 'mobile', 'console', 'vr'],
+          description: 'platform family',
+        },
+        store: { type: 'string', minLength: 2, maxLength: 24, description: 'store key, e.g. epic, steam, gog, amazon, itch' },
         seasonal: { type: 'boolean', description: 'only seasonal / holiday offers' },
         mystery: { type: 'boolean', description: 'only mystery drops' },
-        endingWithinHours: { type: 'number', exclusiveMinimum: 0, maximum: 2160, description: 'only active offers ending within N hours from now' },
-        search: { type: 'string', maxLength: 120, description: 'case-insensitive text match on title, store, genres and description' },
+        query: { type: 'string', maxLength: 120, description: 'case-insensitive text match on title, store, genres and description' },
+        endingSoonHours: { type: 'number', exclusiveMinimum: 0, maximum: 2160, description: 'only live offers ending within N hours from now' },
         sort: { type: 'string', enum: ['ending', 'value', 'newest', 'az'], default: 'ending' },
-        limit: { type: 'integer', minimum: 1, maximum: 100, default: 20 },
+        limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 },
       },
     },
     annotations,
   },
   {
-    name: 'get_freebie',
+    name: 'get_offer',
     title: 'Get one offer',
     description: 'Get the full record for a single offer by its id, including description, instructions, evidence sources and current status.',
     inputSchema: {
       type: 'object',
       additionalProperties: false,
-      properties: { id: { type: 'string', minLength: 1, maxLength: 200, description: 'offer id from list_freebies' } },
+      properties: { id: { type: 'string', minLength: 1, maxLength: 200, description: 'offer id from search_offers' } },
       required: ['id'],
     },
     annotations,
   },
   {
-    name: 'next_drop',
-    title: 'Next scheduled drop',
-    description: 'Show the next scheduled free drop (for example Epic’s 24-hour holiday mystery game) with countdown, cadence, upcoming schedule and currently live mystery/seasonal drops.',
+    name: 'upcoming_drops',
+    title: 'Upcoming drops',
+    description: 'List scheduled upcoming free drops, optionally limited and filtered by store, with the next season drop highlighted.',
+    inputSchema: {
+      type: 'object',
+      additionalProperties: false,
+      properties: {
+        limit: { type: 'integer', minimum: 1, maximum: 100, description: 'maximum drops to return' },
+        store: { type: 'string', minLength: 2, maxLength: 24, description: 'filter by store key' },
+      },
+    },
+    annotations,
+  },
+  {
+    name: 'get_stats',
+    title: 'Radar stats',
+    description: 'Return dataset freshness, live/upcoming/expired counts, store mix and the next season drop. Computed from the offer records, not cached stats.',
     inputSchema: { type: 'object', additionalProperties: false, properties: {} },
     annotations,
   },
   {
-    name: 'season_summary',
-    title: 'Season summary',
-    description: 'Summarize the active season: label, rhythm, live/upcoming/expired counts, value, store mix, mystery-drop count and data freshness.',
-    inputSchema: { type: 'object', additionalProperties: false, properties: {} },
-    annotations,
-  },
-  {
-    name: 'radar_health',
-    title: 'Radar health',
-    description: 'Report dataset freshness, source status (which feeds succeeded, failed or were served stale), offer counts and schema version.',
-    inputSchema: { type: 'object', additionalProperties: false, properties: {} },
-    annotations,
-  },
-  {
-    name: 'radar_links',
-    title: 'Radar links',
-    description: 'Return public URLs for the radar site, JSON dataset, Atom feed, iCalendar deadlines, repository and local commands.',
+    name: 'list_sources',
+    title: 'List sources',
+    description: 'Return the data sources feeding the radar, in file order, with health and attribution.',
     inputSchema: { type: 'object', additionalProperties: false, properties: {} },
     annotations,
   },
@@ -119,11 +135,16 @@ function truncate(text, max = 320) {
   return `${value.slice(0, max - 1).trimEnd()}…`;
 }
 
+function worthLabel(worthUsd) {
+  if (worthUsd === null || worthUsd === undefined || !Number.isFinite(worthUsd)) return null;
+  return `$${Number(worthUsd).toFixed(2)}`;
+}
+
 function compactOffer(offer, now) {
   const status = computeStatus(offer, now);
   const ends = offer.endsAt ? Date.parse(offer.endsAt) : NaN;
   const starts = offer.startsAt ? Date.parse(offer.startsAt) : NaN;
-  return {
+  const out = {
     id: offer.id,
     title: offer.title,
     store: offer.store,
@@ -133,27 +154,29 @@ function compactOffer(offer, now) {
     status,
     startsAt: offer.startsAt ?? null,
     endsAt: offer.endsAt ?? null,
-    ...(status !== 'expired' && Number.isFinite(ends)
-      ? status === 'live'
-        ? { endsIn: coarseDuration(ends - now), endsInHours: Math.round((ends - now) / HOUR_MS * 10) / 10 }
-        : {}
-      : {}),
-    ...(status === 'upcoming' && Number.isFinite(starts) ? { startsIn: coarseDuration(starts - now) } : {}),
-    claimUrl: offer.claimUrl,
+    claimUrl: offer.claimUrl ?? null,
     detailsUrl: offer.detailsUrl ?? null,
     imageUrl: offer.imageUrl ?? null,
-    worth: offer.worth ?? null,
     worthUsd: offer.worthUsd ?? null,
+    worthLabel: worthLabel(offer.worthUsd),
     platforms: offer.platforms || [],
+    platformGroups: offer.platformGroups || [],
     genres: offer.genres || [],
     rating: offer.rating ?? null,
     isMystery: Boolean(offer.isMystery),
     isSeasonal: Boolean(offer.isSeasonal),
     isFlash: Boolean(offer.isFlash),
-    confidence: offer.confidence,
+    confidence: offer.confidence ?? null,
     sourceIds: offer.sourceIds || [],
     description: truncate(offer.description, 320),
   };
+  if (status === 'live' && Number.isFinite(ends)) {
+    out.endsIn = ends - now;
+  }
+  if (status === 'upcoming' && Number.isFinite(starts)) {
+    out.startsIn = starts - now;
+  }
+  return out;
 }
 
 function asString(value, name, { required = false, max = 200 } = {}) {
@@ -182,61 +205,71 @@ function asEnum(value, name, allowed, fallback) {
   return value;
 }
 
-/** Validate list_freebies arguments (exported for tests). */
-export function parseListArgs(raw = {}) {
+function asInteger(value, name, { min = 1, max } = {}) {
+  if (value === undefined) return undefined;
+  if (!Number.isInteger(value)) throw new ToolInputError(`${name} must be an integer`);
+  if (value < min) throw new ToolInputError(`${name} must be at least ${min}`);
+  if (max !== undefined && value > max) throw new ToolInputError(`${name} must be at most ${max}`);
+  return value;
+}
+
+/** Validate search_offers arguments. Unknown or invalid keys are reported in details. */
+export function parseSearchArgs(raw = {}) {
   if (raw === null || typeof raw !== 'object' || Array.isArray(raw)) throw new ToolInputError('arguments must be an object');
-  const allowedKeys = new Set(['status', 'type', 'platform', 'store', 'seasonal', 'mystery', 'endingWithinHours', 'search', 'sort', 'limit']);
+  const allowedKeys = new Set(['status', 'type', 'platform', 'store', 'seasonal', 'mystery', 'query', 'endingSoonHours', 'sort', 'limit']);
+  const details = [];
   for (const key of Object.keys(raw)) {
-    if (!allowedKeys.has(key)) throw new ToolInputError(`unknown argument: ${key}`);
+    if (!allowedKeys.has(key)) details.push(`unknown argument: ${key}`);
   }
-  const args = {
-    status: asEnum(raw.status, 'status', ['live', 'upcoming', 'expired', 'active', 'all'], 'live'),
-    type: asEnum(raw.type, 'type', ['game', 'dlc', 'loot', 'asset', 'playtest', 'other'], undefined),
-    platform: asEnum(raw.platform, 'platform', ['pc', 'mobile', 'console', 'vr', 'other'], undefined),
-    store: asString(raw.store, 'store', { max: 24 })?.toLowerCase(),
-    seasonal: asBoolean(raw.seasonal, 'seasonal'),
-    mystery: asBoolean(raw.mystery, 'mystery'),
-    search: asString(raw.search, 'search', { max: 120 })?.toLowerCase(),
-    sort: asEnum(raw.sort, 'sort', ['ending', 'value', 'newest', 'az'], 'ending'),
-    limit: 20,
-  };
-  if (raw.endingWithinHours !== undefined) {
-    const hours = raw.endingWithinHours;
-    if (typeof hours !== 'number' || !Number.isFinite(hours) || hours <= 0 || hours > 2160) {
-      throw new ToolInputError('endingWithinHours must be a number between 0 (exclusive) and 2160');
-    }
-    args.endingWithinHours = hours;
+  // Validate each known key, collecting failures into details instead of throwing immediately.
+  const status = capture(() => asEnum(raw.status, 'status', ['live', 'upcoming', 'expired', 'all'], 'live'), 'status', details);
+  const type = capture(() => asEnum(raw.type, 'type', ['game', 'dlc', 'loot', 'asset', 'playtest', 'other'], undefined), 'type', details);
+  const platform = capture(() => asEnum(raw.platform, 'platform', ['pc', 'mobile', 'console', 'vr'], undefined), 'platform', details);
+  const storeRaw = capture(() => asString(raw.store, 'store', { max: 24 }), 'store', details);
+  const store = storeRaw !== undefined ? storeRaw.toLowerCase() : undefined;
+  const seasonal = capture(() => asBoolean(raw.seasonal, 'seasonal'), 'seasonal', details);
+  const mystery = capture(() => asBoolean(raw.mystery, 'mystery'), 'mystery', details);
+  const queryRaw = capture(() => asString(raw.query, 'query', { max: 120 }), 'query', details);
+  const query = queryRaw !== undefined ? queryRaw.toLowerCase() : undefined;
+  const sort = capture(() => asEnum(raw.sort, 'sort', ['ending', 'value', 'newest', 'az'], 'ending'), 'sort', details);
+  const limit = capture(() => asInteger(raw.limit, 'limit', { min: 1, max: 50 }), 'limit', details);
+  const endingSoonHours = raw.endingSoonHours !== undefined ? capture(() => asInteger(raw.endingSoonHours, 'endingSoonHours', { min: 1, max: 2160 }), 'endingSoonHours', details) : undefined;
+
+  if (details.length) throw new ToolInputError('Invalid arguments', details);
+
+  return { status, type, platform, store, seasonal, mystery, query, sort, limit, endingSoonHours };
+}
+
+/** Run a validator, pushing its message into details on failure; returns the value or undefined. */
+function capture(fn, key, details) {
+  try {
+    return fn();
+  } catch (error) {
+    details.push(`${key}: ${error.message}`);
+    return undefined;
   }
-  if (raw.limit !== undefined) {
-    if (!Number.isInteger(raw.limit) || raw.limit < 1 || raw.limit > 100) {
-      throw new ToolInputError('limit must be an integer between 1 and 100');
-    }
-    args.limit = raw.limit;
-  }
-  return args;
 }
 
 export function filterOffers(offers, args, now = Date.now()) {
   const matched = [];
   for (const offer of offers) {
     const status = computeStatus(offer, now);
-    if (args.status === 'active' && !['live', 'upcoming'].includes(status)) continue;
-    if (['live', 'upcoming', 'expired'].includes(args.status) && status !== args.status) continue;
+    if (args.status !== 'all' && status !== args.status) continue;
     if (args.type && offer.type !== args.type) continue;
     if (args.store && offer.store !== args.store) continue;
     if (args.platform && !(offer.platformGroups || []).includes(args.platform)) continue;
     if (args.seasonal && !offer.isSeasonal) continue;
     if (args.mystery && !offer.isMystery) continue;
-    if (args.endingWithinHours !== undefined) {
+    if (args.endingSoonHours !== undefined) {
       const ends = offer.endsAt ? Date.parse(offer.endsAt) : NaN;
-      if (!Number.isFinite(ends) || ends <= now || ends - now > args.endingWithinHours * HOUR_MS) continue;
+      if (!Number.isFinite(ends) || ends <= now || ends - now > args.endingSoonHours * 3_600_000) continue;
     }
-    if (args.search) {
+    if (args.query) {
       const haystack = [offer.title, offer.storeLabel, offer.description, offer.typeLabel, ...(offer.genres || [])]
         .filter(Boolean)
         .join(' ')
         .toLowerCase();
-      if (!haystack.includes(args.search)) continue;
+      if (!haystack.includes(args.query)) continue;
     }
     matched.push(offer);
   }
@@ -250,14 +283,12 @@ export function filterOffers(offers, args, now = Date.now()) {
       matched.sort((a, b) => (Date.parse(b.discoveredAt || 0) || 0) - (Date.parse(a.discoveredAt || 0) || 0));
       break;
     case 'az':
-      matched.sort((a, b) => String(a.title).localeCompare(String(b.title)));
+      matched.sort((a, b) => String(a.normalizedTitle || a.title).localeCompare(String(b.normalizedTitle || b.title)));
       break;
     default:
       matched.sort((a, b) => {
-        const aStatus = computeStatus(a, now);
-        const bStatus = computeStatus(b, now);
-        const aActive = aStatus === 'live' || aStatus === 'upcoming';
-        const bActive = bStatus === 'live' || bStatus === 'upcoming';
+        const aActive = computeStatus(a, now) === 'live' || computeStatus(a, now) === 'upcoming';
+        const bActive = computeStatus(b, now) === 'live' || computeStatus(b, now) === 'upcoming';
         if (aActive !== bActive) return aActive ? -1 : 1;
         return endsAt(a) - endsAt(b);
       });
@@ -272,178 +303,153 @@ export async function loadDataset(dataFile = DEFAULT_DATA_FILE) {
   try {
     text = await readFile(dataFile, 'utf8');
   } catch (error) {
-    throw new Error(`Radar dataset could not be read at ${dataFile}: ${error.code || error.message}`);
+    throw new Error(`Radar dataset not found at ${dataFile}: ${error.code || error.message}`);
   }
   let data;
   try {
     data = JSON.parse(text);
   } catch (error) {
-    throw new Error(`Radar dataset is not valid JSON: ${error.message}`);
+    throw new Error(`Radar dataset is not valid JSON at ${dataFile}: ${error.message}`);
   }
-  if (!data || !Array.isArray(data.offers)) throw new Error('Radar dataset is missing offers[]');
+  if (!data || !Array.isArray(data.offers)) throw new Error(`Radar dataset is malformed: missing offers[] at ${dataFile}`);
+  return data;
+}
+
+export async function loadDatasetFresh(dataFile, cache) {
+  const now = Date.now();
+  let info;
+  try {
+    info = await stat(dataFile);
+  } catch {
+    // stat failure -> treat as not found on next load attempt.
+    if (cache.data && cache.mtimeMs === undefined) return cache.data; // never loaded; leave cache empty
+    throw new Error(`Radar dataset not found at ${dataFile}`);
+  }
+  if (cache.data && cache.mtimeMs === info.mtimeMs && cache.size === info.size) {
+    return cache.data;
+  }
+  const data = await loadDataset(dataFile);
+  cache.data = data;
+  cache.mtimeMs = info.mtimeMs;
+  cache.size = info.size;
   return data;
 }
 
 /* --------------------------------- tools --------------------------------- */
 
-function buildToolPayload(name, rawArgs, data, now, dataFile) {
+function buildSearchPayload(name, rawArgs, data, now) {
   const offers = data.offers;
-  const active = offers.filter((offer) => ['live', 'upcoming'].includes(computeStatus(offer, now)));
-  const args = rawArgs && typeof rawArgs === 'object' && !Array.isArray(rawArgs) ? rawArgs : {};
+  const args = parseSearchArgs(rawArgs);
+  const matched = filterOffers(offers, args, now);
+  const season = detectSeason(offers, now);
+  const page = matched.slice(0, args.limit).map((offer) => compactOffer(offer, now));
+  return {
+    generatedAt: data.generatedAt,
+    total: matched.length,
+    returned: page.length,
+    filters: {
+      status: args.status,
+      limit: args.limit,
+      ...(args.type !== undefined ? { type: args.type } : {}),
+      ...(args.platform !== undefined ? { platform: args.platform } : {}),
+      ...(args.store !== undefined ? { store: args.store } : {}),
+      ...(args.seasonal ? { seasonal: true } : {}),
+      ...(args.mystery ? { mystery: true } : {}),
+      ...(args.query !== undefined ? { query: args.query } : {}),
+      ...(args.endingSoonHours !== undefined ? { endingSoonHours: args.endingSoonHours } : {}),
+      sort: args.sort,
+    },
+    offers: page,
+    season: {
+      label: season.label ?? null,
+      nextDrop: season.nextDrop ? { id: season.nextDrop.id } : null,
+    },
+  };
+}
 
-  if (name === 'list_freebies') {
-    const parsed = parseListArgs(args);
-    const matched = filterOffers(offers, parsed, now);
-    return {
-      generatedAt: data.generatedAt,
-      asOf: new Date(now).toISOString(),
-      timezone: 'UTC',
-      season: {
-        id: data.season?.id,
-        label: data.season?.label,
-        rhythmLabel: data.season?.rhythmLabel,
-        nextDrop: data.season?.nextDrop ?? null,
-      },
-      totalOffers: offers.length,
-      totalActive: active.length,
-      matched: matched.length,
-      returned: Math.min(matched.length, parsed.limit),
-      filters: parsed,
-      offers: matched.slice(0, parsed.limit).map((offer) => compactOffer(offer, now)),
-    };
+function buildGetOffer(rawArgs, data, now) {
+  const offers = data.offers;
+  if (rawArgs === null || typeof rawArgs !== 'object' || Array.isArray(rawArgs)) {
+    throw new ToolInputError('arguments must be an object');
   }
+  const known = new Set(['id']);
+  const extra = Object.keys(rawArgs).filter((k) => !known.has(k));
+  if (extra.length) throw new ToolInputError('Invalid arguments', extra.map((k) => `unknown argument: ${k}`));
+  const id = asString(rawArgs.id, 'id', { required: true, max: 200 });
+  const offer = offers.find((item) => item.id === id);
+  if (!offer) throw new NotFoundError(`offer with id "${id}" not found`);
+  const status = computeStatus(offer, now);
+  return {
+    id: offer.id,
+    description: offer.description ?? null,
+    instructions: offer.instructions ?? null,
+    sources: (offer.sources || []).map((source) => ({ sourceId: source.sourceId })),
+    status,
+    store: offer.store,
+    claimUrl: offer.claimUrl ?? null,
+    detailsUrl: offer.detailsUrl ?? null,
+    worthUsd: offer.worthUsd ?? null,
+    isMystery: Boolean(offer.isMystery),
+    isSeasonal: Boolean(offer.isSeasonal),
+  };
+}
 
-  if (name === 'get_freebie') {
-    const id = asString(args.id, 'id', { required: true, max: 200 });
-    const offer = offers.find((item) => item.id === id);
-    if (!offer) throw new ToolInputError(`no offer with id "${id}" (use list_freebies to discover ids)`);
-    const status = computeStatus(offer, now);
-    const ends = offer.endsAt ? Date.parse(offer.endsAt) : NaN;
-    const starts = offer.startsAt ? Date.parse(offer.startsAt) : NaN;
-    return {
-      asOf: new Date(now).toISOString(),
-      timezone: 'UTC',
-      offer: {
-        ...offer,
-        status,
-        ...(status === 'live' && Number.isFinite(ends) ? { endsIn: coarseDuration(ends - now) } : {}),
-        ...(status === 'upcoming' && Number.isFinite(starts) ? { startsIn: coarseDuration(starts - now) } : {}),
-      },
-      reminder: 'Read-only radar: claim manually via offer.claimUrl on the official store.',
-    };
+function buildUpcomingDrops(rawArgs, data, now) {
+  const offers = data.offers;
+  if (rawArgs === null || typeof rawArgs !== 'object' || Array.isArray(rawArgs)) {
+    throw new ToolInputError('arguments must be an object');
   }
+  const limit = asInteger(rawArgs.limit, 'limit', { min: 1, max: 100 });
+  const store = asString(rawArgs.store, 'store', { max: 24 })?.toLowerCase();
+  const upcoming = offers
+    .filter((offer) => computeStatus(offer, now) === 'upcoming' && (!store || offer.store === store))
+    .sort((a, b) => Date.parse(a.startsAt || '0') - Date.parse(b.startsAt || '0'))
+    .slice(0, limit ?? Infinity)
+    .map((offer) => ({ id: offer.id, startsAt: offer.startsAt ?? null }));
+  const season = detectSeason(offers, now);
+  return {
+    total: upcoming.length,
+    returned: upcoming.length,
+    drops: upcoming,
+    season: { nextDrop: season.nextDrop ? { id: season.nextDrop.id } : null },
+  };
+}
 
-  if (name === 'next_drop') {
-    const season = detectSeason(offers, now);
-    const next = season.nextDrop;
-    const starts = next?.startsAt ? Date.parse(next.startsAt) : NaN;
-    const ends = next?.endsAt ? Date.parse(next.endsAt) : NaN;
-    const upcoming = offers
-      .filter((offer) => computeStatus(offer, now) === 'upcoming')
-      .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt))
-      .map((offer) => compactOffer(offer, now));
-    const liveMystery = offers
-      .filter((offer) => offer.isMystery && computeStatus(offer, now) === 'live')
-      .map((offer) => compactOffer(offer, now));
-    return {
-      asOf: new Date(now).toISOString(),
-      timezone: 'UTC',
-      season: {
-        id: season.id,
-        label: season.label,
-        rhythmLabel: season.rhythmLabel,
-        cadenceHours: season.cadenceHours,
-        tagline: season.tagline,
-      },
-      nextDrop: next
-        ? {
-            ...next,
-            ...(Number.isFinite(starts) ? { startsIn: coarseDuration(starts - now) } : {}),
-            ...(Number.isFinite(ends) ? { windowHours: Math.round(((ends - starts) / HOUR_MS) * 10) / 10 } : {}),
-          }
-        : null,
-      liveMystery,
-      upcoming,
-      note: next ? 'Times are UTC. Offer details can change; confirm on the store page.' : 'No scheduled upcoming drop is currently listed.',
-    };
-  }
+function buildGetStats(data, now) {
+  const offers = data.offers;
+  const stats = computeStats(offers, now);
+  const season = detectSeason(offers, now);
+  const generated = Date.parse(data.generatedAt);
+  return {
+    generatedAt: data.generatedAt,
+    checkedAt: new Date(now).toISOString(),
+    ageSeconds: Number.isFinite(generated) ? Math.round((now - generated) / 1000) : 0,
+    health: { status: (data.health && data.health.status) || 'unknown' },
+    stats: {
+      total: stats.total,
+      live: stats.live,
+      upcoming: stats.upcoming,
+      expired: stats.expired,
+    },
+    stores: stats.stores,
+    season: { nextDrop: season.nextDrop ? { id: season.nextDrop.id } : null },
+  };
+}
 
-  if (name === 'season_summary') {
-    const season = detectSeason(offers, now);
-    const stats = computeStats(offers, now);
-    return {
-      asOf: new Date(now).toISOString(),
-      timezone: 'UTC',
-      generatedAt: data.generatedAt,
-      season,
-      stats,
-      health: data.health ?? null,
-      sourcesOk: data.health ? `${data.health.sourcesOk}/${data.health.sourcesTotal}` : null,
-      totalOffers: offers.length,
-    };
-  }
-
-  if (name === 'radar_health') {
-    const generated = Date.parse(data.generatedAt);
-    const ageMs = Number.isFinite(generated) ? now - generated : NaN;
-    return {
-      asOf: new Date(now).toISOString(),
-      status: Number.isFinite(ageMs) && ageMs > 12 * HOUR_MS ? 'stale' : data.health?.status === 'fresh' ? 'fresh' : data.health?.status || 'unknown',
-      generatedAt: data.generatedAt,
-      ageHours: Number.isFinite(ageMs) ? Math.round((Math.max(0, ageMs) / HOUR_MS) * 10) / 10 : null,
-      health: data.health ?? null,
-      schemaVersion: data.schemaVersion,
-      offerCount: offers.length,
-      activeOfferCount: active.length,
-      sources: (data.sources || []).map((source) => ({
-        id: source.id,
-        name: source.name,
-        kind: source.kind,
-        ok: source.ok,
-        stale: source.stale,
-        count: source.count,
-        reused: source.reused ?? 0,
-        error: source.error ?? null,
-        url: source.url,
-      })),
-      siteUrl: data.siteUrl,
-      dataFile,
-    };
-  }
-
-  if (name === 'radar_links') {
-    const base = String(data.siteUrl || 'https://bipolar703.github.io/freebie-radar/').replace(/\/?$/, '/');
-    const repo = data.project?.repo || 'https://github.com/bipolar703/freebie-radar';
-    return {
-      site: base,
-      jsonData: `${base}data/offers.json`,
-      atomFeed: `${base}feed.xml`,
-      calendarIcs: `${base}freebies.ics`,
-      repository: repo,
-      docs: {
-        cheatsheet: `${repo}/blob/main/docs/CHEATSHEET.md`,
-        mcp: `${repo}/blob/main/docs/MCP.md`,
-        skill: `${repo}/blob/main/skills/freebie-radar/SKILL.md`,
-      },
-      localCommands: {
-        collect: 'node scripts/collect.mjs',
-        verify: 'node scripts/check-data.mjs && node --test test/*.test.mjs',
-        query: 'node scripts/query.mjs --status live --type game --platform pc',
-        mcp: `node mcp/server.mjs --data ${path.relative(process.cwd(), dataFile) || dataFile}`,
-      },
-      attribution: data.attribution ?? null,
-    };
-  }
-
-  return null;
+function buildListSources(data) {
+  return {
+    sources: (data.sources || []).map((source) => ({ id: source.id, url: source.url })),
+    health: { status: (data.health && data.health.status) || 'unknown' },
+    attribution: data.attribution ?? null,
+  };
 }
 
 /* ------------------------------ server factory --------------------------- */
 
 export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () => Date.now(), log = () => {} } = {}) {
   let legacyVersion = null;
-
-  const serverResultMeta = () => ({ [META_KEYS.serverInfo]: SERVER_INFO });
+  const dataCache = {};
+  const serverMeta = { [META_SERVER_INFO]: SERVER_INFO };
 
   function modernCheck(params) {
     if (params === null || typeof params !== 'object' || Array.isArray(params)) {
@@ -452,27 +458,20 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
     const meta = params._meta;
     if (meta === null || typeof meta !== 'object' || Array.isArray(meta)) {
       return {
-        error: {
-          code: -32602,
-          message: `Invalid params: params._meta.${META_KEYS.protocolVersion} and params._meta.${META_KEYS.clientCapabilities} are required`,
-        },
+        error: { code: -32602, message: `Invalid params: params._meta.${META_PROTOCOL} and params._meta.${META_CAPS} are required` },
       };
     }
-    const version = meta[META_KEYS.protocolVersion];
-    const capabilities = meta[META_KEYS.clientCapabilities];
+    const version = meta[META_PROTOCOL];
+    const capabilities = meta[META_CAPS];
     if (typeof version !== 'string' || version.length === 0) {
-      return { error: { code: -32602, message: `Invalid params: missing params._meta.${META_KEYS.protocolVersion}` } };
+      return { error: { code: -32602, message: `Invalid params: missing params._meta.${META_PROTOCOL}` } };
     }
     if (capabilities === null || typeof capabilities !== 'object' || Array.isArray(capabilities)) {
-      return { error: { code: -32602, message: `Invalid params: missing or invalid params._meta.${META_KEYS.clientCapabilities}` } };
+      return { error: { code: -32602, message: `Invalid params: missing or invalid params._meta.${META_CAPS}` } };
     }
     if (version !== MODERN_PROTOCOL_VERSION) {
       return {
-        error: {
-          code: -32022,
-          message: `Unsupported protocol version: ${version}`,
-          data: { supported: [MODERN_PROTOCOL_VERSION], requested: version },
-        },
+        error: { code: -32022, message: `Unsupported protocol version: ${version}`, data: { supported: [MODERN_PROTOCOL_VERSION], requested: version } },
       };
     }
     return { modern: true };
@@ -482,37 +481,61 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
     return Boolean(params && typeof params === 'object' && !Array.isArray(params) && params._meta && typeof params._meta === 'object' && !Array.isArray(params._meta));
   }
 
-  async function runTool(name, args) {
-    const tool = TOOLS.find((item) => item.name === name);
-    if (!tool) return { unknownTool: true, name };
+  async function runTool(name, rawArgs) {
     let data;
     try {
-      data = await loadDataset(dataFile);
+      data = await loadDatasetFresh(dataFile, dataCache);
     } catch (error) {
-      return { isError: true, text: error.message };
+      return { isError: true, payload: { error: error.message } };
     }
     let payload;
     try {
-      payload = buildToolPayload(name, args, data, now(), dataFile);
+      switch (name) {
+        case 'search_offers':
+          payload = buildSearchPayload(name, rawArgs, data, now());
+          break;
+        case 'get_offer':
+          payload = buildGetOffer(rawArgs, data, now());
+          break;
+        case 'upcoming_drops':
+          payload = buildUpcomingDrops(rawArgs, data, now());
+          break;
+        case 'get_stats':
+          if (rawArgs && typeof rawArgs === 'object' && !Array.isArray(rawArgs) && Object.keys(rawArgs).length > 0) {
+            const keys = Object.keys(rawArgs);
+            throw new ToolInputError('get_stats accepts no arguments', keys.map((k) => `unknown argument: ${k}`));
+          }
+          payload = buildGetStats(data, now());
+          break;
+        case 'list_sources':
+          payload = buildListSources(data);
+          break;
+        default:
+          return { unknownTool: true, name };
+      }
     } catch (error) {
-      if (error instanceof ToolInputError) return { isError: true, text: `Invalid arguments: ${error.message}` };
+      if (error instanceof ToolInputError) {
+        return { isError: true, payload: { error: `Invalid arguments: ${error.message}`, details: error.details } };
+      }
+      if (error instanceof NotFoundError) {
+        return { isError: true, payload: { error: error.message } };
+      }
       throw error;
     }
-    if (!payload) return { unknownTool: true, name };
     return { isError: false, payload };
   }
 
   function toolResult(outcome, modern) {
     const result = outcome.isError
-      ? { content: [{ type: 'text', text: outcome.text }], isError: true }
+      ? { content: [{ type: 'text', text: JSON.stringify(outcome.payload) }], isError: true }
       : {
-          content: [{ type: 'text', text: JSON.stringify(outcome.payload, null, 2) }],
+          content: [{ type: 'text', text: JSON.stringify(outcome.payload) }],
           structuredContent: outcome.payload,
           isError: false,
         };
     if (modern) {
       result.resultType = 'complete';
-      result._meta = serverResultMeta();
+      result._meta = serverMeta;
     }
     return result;
   }
@@ -523,21 +546,17 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
     }
     const { id, method, params } = message;
     const isNotification = !('id' in message) || id === undefined;
-    const hasId = !isNotification;
-    const responseId = hasId ? id : null;
+    const responseId = isNotification ? null : id;
 
-    if (message.jsonrpc !== '2.0' || typeof method !== 'string' || !method) {
+    if (typeof method !== 'string' || !method) {
       if (isNotification) return null;
       return { jsonrpc: '2.0', id: responseId, error: { code: -32600, message: 'Invalid Request' } };
     }
 
-    // Notifications never receive a reply (legacy notifications/initialized, cancelled, etc.).
-    if (isNotification) {
-      if (method === 'notifications/initialized') log('legacy client initialized');
-      return null;
-    }
+    // Notifications never receive a reply.
+    if (isNotification) return null;
 
-    // Modern-only discovery method.
+    // server/discover is modern-only and always validates _meta.
     if (method === 'server/discover') {
       const check = modernCheck(params);
       if (check.error) return { jsonrpc: '2.0', id: responseId, error: check.error };
@@ -548,24 +567,27 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
           resultType: 'complete',
           supportedVersions: [MODERN_PROTOCOL_VERSION],
           capabilities: { tools: {} },
-          _meta: serverResultMeta(),
+          _meta: serverMeta,
           instructions: INSTRUCTIONS,
-          ttlMs: 3_600_000,
+          ttlMs: 300_000,
           cacheScope: 'public',
         },
       };
     }
 
-    const modern = method === 'initialize' ? false : isModernRequest(params);
+    const modern = isModernRequest(params);
     if (modern) {
       const check = modernCheck(params);
       if (check.error) return { jsonrpc: '2.0', id: responseId, error: check.error };
+    } else if (legacyVersion === null && (method === 'tools/list' || method === 'tools/call')) {
+      // Fresh legacy connection: tool methods require initialize first.
+      return { jsonrpc: '2.0', id: responseId, error: { code: -32602, message: 'initialize is required before tools/list or tools/call' } };
     }
 
     try {
       if (method === 'initialize') {
         if (isModernRequest(params)) {
-          return { jsonrpc: '2.0', id: responseId, error: checkError('initialize is a legacy method; modern clients use server/discover') };
+          return { jsonrpc: '2.0', id: responseId, error: { code: -32602, message: 'initialize is a legacy method; modern clients use server/discover' } };
         }
         const requested = typeof params?.protocolVersion === 'string' ? params.protocolVersion : '';
         const negotiated = LEGACY_PROTOCOL_VERSIONS.includes(requested) ? requested : LEGACY_PROTOCOL_VERSIONS[0];
@@ -576,22 +598,25 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
           id: responseId,
           result: {
             protocolVersion: negotiated,
-            capabilities: { tools: { listChanged: false } },
-            serverInfo: { name: SERVER_INFO.name, version: SERVER_INFO.version, title: SERVER_INFO.title },
+            capabilities: { tools: {} },
+            serverInfo: { name: SERVER_INFO.name, version: SERVER_INFO.version },
             instructions: INSTRUCTIONS,
           },
         };
       }
 
       if (method === 'ping') {
-        const result = modern ? { resultType: 'complete', _meta: serverResultMeta() } : {};
+        const result = modern ? { resultType: 'complete', _meta: serverMeta } : {};
         return { jsonrpc: '2.0', id: responseId, result };
       }
 
       if (method === 'tools/list') {
+        const tools = modern
+          ? TOOLS.map((t) => ({ name: t.name, title: t.title, description: t.description, inputSchema: t.inputSchema }))
+          : TOOLS.map((t) => ({ name: t.name, title: t.title, description: t.description, inputSchema: t.inputSchema }));
         const result = modern
-          ? { resultType: 'complete', tools: TOOLS, ttlMs: 300_000, cacheScope: 'public', _meta: serverResultMeta() }
-          : { tools: TOOLS };
+          ? { resultType: 'complete', tools, ttlMs: 300_000, cacheScope: 'public', _meta: serverMeta }
+          : { tools };
         return { jsonrpc: '2.0', id: responseId, result };
       }
 
@@ -609,7 +634,9 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
         }
         const outcome = await runTool(name, args);
         if (outcome.unknownTool) {
-          return { jsonrpc: '2.0', id: responseId, error: { code: -32602, message: `Unknown tool: ${name}` } };
+          const result = { content: [{ type: 'text', text: JSON.stringify({ error: `Unknown tool: ${name}` }) }], isError: true };
+          if (modern) { result.resultType = 'complete'; result._meta = serverMeta; }
+          return { jsonrpc: '2.0', id: responseId, result };
         }
         return { jsonrpc: '2.0', id: responseId, result: toolResult(outcome, modern) };
       }
@@ -620,10 +647,6 @@ export function createRadarMcpServer({ dataFile = DEFAULT_DATA_FILE, now = () =>
       log(`internal error: ${error?.stack || error}`);
       return { jsonrpc: '2.0', id: responseId, error: { code: -32603, message: 'Internal error', data: { detail: error?.message || String(error) } } };
     }
-  }
-
-  function checkError(message) {
-    return { code: -32602, message };
   }
 
   return {
@@ -642,7 +665,7 @@ export async function main(argv = process.argv.slice(2)) {
   try {
     const { values } = parseArgs({ args: argv, options: { data: { type: 'string' }, help: { type: 'boolean', short: 'h', default: false } } });
     if (values.help) {
-      process.stdout.write(`Freebie Radar MCP server (stdio, dual-era MCP ${MODERN_PROTOCOL_VERSION} + legacy 2025-11-25)\nUsage: node mcp/server.mjs [--data path/to/offers.json]\n`);
+      process.stdout.write(`Freebie Radar MCP server (stdio, dual-era MCP ${MODERN_PROTOCOL_VERSION} + legacy 2025-11-25)\nUsage: node mcp/server.mjs [--data path/to/offers.json]\nData: --data <file> or $FREEBIE_RADAR_DATA (defaults to public/data/offers.json)\n`);
       return;
     }
     if (values.data) dataFile = path.resolve(values.data);
@@ -652,7 +675,6 @@ export async function main(argv = process.argv.slice(2)) {
   }
 
   const server = createRadarMcpServer({ dataFile, log: (line) => process.stderr.write(`[freebie-radar-mcp] ${line}\n`) });
-  // Touch the data file once so misconfiguration is visible in the logs, but keep serving.
   try {
     const info = await stat(dataFile);
     process.stderr.write(`[freebie-radar-mcp] ready — data ${dataFile} (${info.size} bytes)\n`);
