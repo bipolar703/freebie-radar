@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freebie Radar — live free games, seasonal drops &amp; mystery giveaways</title>
+  <meta name="description" content="Freebie Radar is an ad-free, open-source radar for free PC and mobile games, DLC and loot across Epic Games, Steam, GOG, Amazon, itch.io and more. Live countdowns, seasonal drop tracking, calendar, RSS and an MCP server for your AI agents.">
+  <meta name="theme-color" content="#121314">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Freebie Radar — free games, spotted before they vanish">
+  <meta property="og:description" content="An ad-free, FOSS radar for live free games and 24-hour mystery drops across Epic, Steam, GOG, Amazon, itch.io and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bipolar703.github.io/freebie-radar/">
+  <meta property="og:image" content="https://bipolar703.github.io/freebie-radar/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://bipolar703.github.io/freebie-radar/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Freebie Radar drop wire" href="feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn1.epicgames.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="modulepreload" href="app/core.js">
+  <link rel="modulepreload" href="app/app.js">
+</head>
+<body>
+  <a class="skip-link" href="#drops">Skip to live drops</a>
+
+  <div class="ticker" aria-label="Live radar status">
+    <div class="ticker__track" id="tickerTrack">
+      <span class="ticker__item"><span class="pulse"></span> RADAR WARMING UP</span>
+      <span class="ticker__item">FREEBIE RADAR · FOSS · AD-FREE · MIT</span>
+    </div>
+  </div>
+
+  <header class="masthead" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Freebie Radar home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+          <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2.4"/>
+          <circle cx="20" cy="20" r="9" stroke="currentColor" stroke-width="1.6" opacity=".55"/>
+          <path d="M20 20 33 9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="27" cy="22.5" r="2.8" fill="currentColor"/>
+          <circle cx="14.5" cy="26" r="2" fill="currentColor" opacity=".7"/>
+        </svg>
+      </span>
+      <span class="brand__text">Freebie<span class="brand__slash">/</span>Radar</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#drops">Drop wire</a>
+      <a href="#alerts">Calendar</a>
+      <a href="#sources">Sources</a>
+      <a href="#autoclaim">Auto-claim</a>
+    </nav>
+    <div class="masthead__actions">
+      <button class="btn btn--ghost btn--small" id="installBtn" type="button" hidden>Install app</button>
+      <a class="btn btn--ink btn--small" href="https://github.com/bipolar703/freebie-radar" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.1 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────────────────────── HERO ───────────────────────────── -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__copy">
+        <p class="eyebrow" id="heroKicker"><span class="pulse"></span> Loading the radar…</p>
+        <h1 class="hero__title" id="heroTitle">
+          Free games,<br>
+          spotted <em>before</em><br>
+          they vanish.
+        </h1>
+        <p class="hero__lede" id="heroLede">
+          One calm, ad-free radar for every free game, DLC and seasonal drop worth your time — pulled straight from official stores and open feeds, merged without duplicates, timed to the minute.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--big" href="#drops">
+            Browse live drops
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--outline btn--big" href="#alerts">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3a5 5 0 0 0-5 5v3l-1.5 2.5h13L15 11V8a5 5 0 0 0-5-5Zm0 14a2.2 2.2 0 0 0 2.1-1.5H7.9A2.2 2.2 0 0 0 10 17Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            Set drop alerts
+          </a>
+        </div>
+        <ul class="hero__promises" aria-label="Why Freebie Radar">
+          <li>No ads</li>
+          <li>No account</li>
+          <li>No paywall</li>
+          <li>Open data</li>
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <div class="radar" id="radar">
+          <div class="radar__frame">
+            <svg class="radar__svg" viewBox="0 0 480 480" role="img" aria-labelledby="radarSvgTitle radarSvgDesc">
+              <title id="radarSvgTitle">Seasonal drop radar</title>
+              <desc id="radarSvgDesc">An animated radar sweep tracking live and upcoming free game drops.</desc>
+              <defs>
+                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#d9f24b" stop-opacity=".16"/>
+                  <stop offset="70%" stop-color="#ff5a1f" stop-opacity=".05"/>
+                  <stop offset="100%" stop-color="#121314" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="sweepGrad" x1="240" y1="240" x2="420" y2="60" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ff5a1f" stop-opacity=".85"/>
+                  <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <circle cx="240" cy="240" r="222" class="radar__disc"/>
+              <circle cx="240" cy="240" r="218" fill="url(#radarGlow)"/>
+              <g class="radar__grid">
+                <circle cx="240" cy="240" r="176"/>
+                <circle cx="240" cy="240" r="132"/>
+                <circle cx="240" cy="240" r="88"/>
+                <circle cx="240" cy="240" r="44"/>
+                <line x1="26" y1="240" x2="454" y2="240"/>
+                <line x1="240" y1="26" x2="240" y2="454"/>
+                <line x1="88.6" y1="88.6" x2="391.4" y2="391.4"/>
+                <line x1="391.4" y1="88.6" x2="88.6" y2="391.4"/>
+              </g>
+              <g id="radarTicks"></g>
+              <g class="radar__sweep">
+                <path d="M240 240 L240 24 A216 216 0 0 1 352.3 51.9 Z" fill="url(#sweepGrad)"/>
+                <line x1="240" y1="240" x2="240" y2="24" stroke="#ff5a1f" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+              <g id="radarBlips"></g>
+              <circle cx="240" cy="240" r="4.5" fill="#d9f24b"/>
+            </svg>
+            <div class="radar__center">
+              <span class="radar__overline" id="dialOverline">Next drop</span>
+              <div class="radar__count" id="dialCountdown" role="timer" aria-label="Time until next drop">--:--:--</div>
+              <span class="radar__dropname" id="dialDropName">Scanning the horizon…</span>
+              <span class="radar__date" id="dialDropDate"></span>
+            </div>
+            <span class="radar__coords" aria-hidden="true">360° SCAN · UTC SYNC</span>
+            <span class="radar__bearing" aria-hidden="true">N</span>
+            <span class="radar__bearing radar__bearing--e" aria-hidden="true">E</span>
+            <span class="radar__bearing radar__bearing--s" aria-hidden="true">S</span>
+            <span class="radar__bearing radar__bearing--w" aria-hidden="true">W</span>
+          </div>
+          <div class="radar__caption">
+            <span class="radar__caption-dot" aria-hidden="true"></span>
+            <span id="radarCaption">Listening for seasonal drops…</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────── SCOREBOARD ────────────────────────── -->
+    <section class="scoreboard" aria-label="Radar snapshot">
+      <div class="score">
+        <span class="score__label">Live right now</span>
+        <span class="score__value" id="statLive">—</span>
+        <span class="score__note" id="statLiveNote">free to keep</span>
+      </div>
+      <div class="score">
+        <span class="score__label">On the horizon</span>
+        <span class="score__value" id="statUpcoming">—</span>
+        <span class="score__note" id="statUpcomingNote">scheduled drops</span>
+      </div>
+      <div class="score score--dark">
+        <span class="score__label">Mystery radar</span>
+        <span class="score__value" id="statMystery">—</span>
+        <span class="score__note" id="statMysteryNote">seasonal surprises</span>
+      </div>
+      <div class="score">
+        <span class="score__label">On the table</span>
+        <span class="score__value" id="statValue">—</span>
+        <span class="score__note">total known value, live</span>
+      </div>
+      <div class="score score--alert">
+        <span class="score__label">Ending within 24h</span>
+        <span class="score__value" id="statEnding">—</span>
+        <span class="score__note">claim before they’re gone</span>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── DROP WIRE ────────────────────────── -->
+    <section class="drops" id="drops" aria-labelledby="dropsTitle">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The drop wire</p>
+          <h2 id="dropsTitle">What’s free <em>right now</em></h2>
+        </div>
+        <div class="section-head__meta">
+          <span class="updated" id="lastUpdated">Syncing…</span>
+          <button class="btn btn--outline btn--small" id="refreshBtn" type="button" title="Re-fetch the latest radar data">
+            <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path d="M16.5 10a6.5 6.5 0 1 1-1.9-4.6M16.5 3.5v4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Refresh
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="toolbar__row toolbar__row--top">
+          <label class="search" for="searchInput">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13.5 13.5 3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input id="searchInput" type="search" placeholder="Search games, stores, genres…" autocomplete="off" spellcheck="false">
+          </label>
+          <div class="tabs" role="tablist" aria-label="Offer status">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-status="live">Live now <span class="tab__count" data-count="live">0</span></button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-status="upcoming">Upcoming <span class="tab__count" data-count="upcoming">0</span></button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-status="expired">Ended <span class="tab__count" data-count="expired">0</span></button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-status="all">Everything <span class="tab__count" data-count="all">0</span></button>
+          </div>
+          <label class="sort" for="sortSelect">
+            <span>Sort</span>
+            <select id="sortSelect">
+              <option value="ending">Ending soonest</option>
+              <option value="value">Highest value</option>
+              <option value="newest">Newest first</option>
+              <option value="az">A → Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="toolbar__row toolbar__row--chips">
+          <div class="chips" role="group" aria-label="Offer type">
+            <button class="chip is-active" type="button" data-type="all">All types</button>
+            <button class="chip" type="button" data-type="game">Games</button>
+            <button class="chip" type="button" data-type="dlc">DLC</button>
+            <button class="chip" type="button" data-type="loot">Loot</button>
+            <button class="chip" type="button" data-type="playtest">Playtests</button>
+            <button class="chip" type="button" data-type="asset">Assets</button>
+          </div>
+          <div class="chips" role="group" aria-label="Platform">
+            <button class="chip is-active" type="button" data-platform="all">All platforms</button>
+            <button class="chip" type="button" data-platform="pc">PC</button>
+            <button class="chip" type="button" data-platform="mobile">Mobile</button>
+            <button class="chip" type="button" data-platform="console">Console</button>
+            <button class="chip" type="button" data-platform="vr">VR</button>
+          </div>
+          <div class="chips" role="group" aria-label="Quick filters">
+            <button class="chip chip--toggle" type="button" id="seasonalToggle" aria-pressed="false"><span class="chip__spark" aria-hidden="true">✦</span> Seasonal only</button>
+            <button class="chip chip--toggle" type="button" id="claimedToggle" aria-pressed="false"><span class="chip__check" aria-hidden="true">✓</span> Hide claimed</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p id="resultsSummary" class="results-summary" aria-live="polite">Scanning…</p>
+        <p class="legend"><span class="legend__dot legend__dot--live"></span> live <span class="legend__dot legend__dot--flash"></span> flash drop (≤72h) <span class="legend__dot legend__dot--season"></span> seasonal</p>
+      </div>
+      <div class="drops-grid" id="dropGrid" aria-busy="true">
+        <div class="skeleton skeleton--feature"></div>
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+      </div>
+      <div class="load-more-wrap">
+        <button class="btn btn--outline btn--big" id="loadMoreBtn" type="button" hidden>Load more drops</button>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── CALENDAR / ALERTS ───────────────────── -->
+    <section class="wire" id="alerts" aria-labelledby="alertsTitle">
+      <div class="wire__intro">
+        <p class="eyebrow eyebrow--light">Drop wire &amp; calendar</p>
+        <h2 id="alertsTitle">Never miss a <em>mystery drop</em> again.</h2>
+        <p class="wire__copy">
+          Seasonal events move fast — Epic’s holiday mystery games rotate every 24 hours, and limited keys run out quietly. Pipe Freebie Radar into whatever you already check: a calendar, an RSS reader, a terminal or your own AI agents.
+        </p>
+        <div class="wire__actions">
+          <a class="btn btn--lime btn--big" href="freebies.ics" download="freebie-radar.ics">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 8.5h14M7 3v3M13 3v3m-5 5.5h1.5m2.5 0h1.5M7 14h1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            Add deadlines to calendar
+          </a>
+          <button class="btn btn--outline-light btn--big" id="notifyBtn" type="button">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3a5 5 0 0 0-5 5v3l-1.5 2.5h13L15 11V8a5 5 0 0 0-5-5Zm0 14a2.2 2.2 0 0 0 2.1-1.5H7.9A2.2 2.2 0 0 0 10 17Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            Enable browser alerts
+          </button>
+          <a class="btn btn--outline-light btn--big" href="feed.xml">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="5" cy="15" r="1.6" fill="currentColor"/><path d="M4 9.5a6.5 6.5 0 0 1 6.5 6.5M4 4.5A11.5 11.5 0 0 1 15.5 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Follow the Atom wire
+          </a>
+          <button class="btn btn--outline-light btn--big" id="copyJsonBtn" type="button" data-copy-url="data/offers.json">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            Copy JSON endpoint
+          </button>
+        </div>
+        <p class="wire__hint" id="notifyHint">Browser alerts are delivered while this tab or installed app is open — no server, no tracking, no push account.</p>
+      </div>
+      <div class="wire__timeline">
+        <div class="timeline__head">
+          <span class="timeline__title">Next on the wire</span>
+          <span class="timeline__zone">All times UTC · auto-converted to your timezone in calendar apps</span>
+        </div>
+        <ol class="timeline" id="calendarList">
+          <li class="timeline__empty">Building the schedule…</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────── SOURCES ────────────────────────── -->
+    <section class="sources" id="sources" aria-labelledby="sourcesTitle">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Radical transparency</p>
+          <h2 id="sourcesTitle">Three source families.<br><em>One honest list.</em></h2>
+        </div>
+        <div class="health" id="healthBadge" data-state="unknown">
+          <span class="health__dot" aria-hidden="true"></span>
+          <span id="healthText">Checking sources…</span>
+        </div>
+      </div>
+
+      <div class="method">
+        <article class="method__card">
+          <span class="method__num">01</span>
+          <h3>Official stores first</h3>
+          <p>Epic’s own <code>freeGamesPromotions</code> endpoint gives exact claim links and to-the-minute windows — including upcoming mystery games before they go live. When official and community data disagree, official wins.</p>
+          <span class="method__tag">Confidence: official</span>
+        </article>
+        <article class="method__card">
+          <span class="method__num">02</span>
+          <h3>Curated open feeds</h3>
+          <p>LootScraper’s MIT-licensed feeds cover Epic, Steam, GOG, Amazon Games, Humble and Fab assets. We poll only the 9 feeds that are actively maintained, and skip stale ones instead of padding the list.</p>
+          <span class="method__tag">Confidence: curated</span>
+        </article>
+        <article class="method__card">
+          <span class="method__num">03</span>
+          <h3>Broad community sweep</h3>
+          <p>GamerPower’s public API catches concurrent publisher promotions, itch.io giveaways, key drops and playtests. We strip its ads and evergreen noise, then use it to fill gaps in value, platform and end-date data.</p>
+          <span class="method__tag">Confidence: aggregator</span>
+        </article>
+      </div>
+
+      <div class="sources-board">
+        <div class="sources-board__head">
+          <h3>Live source board</h3>
+          <p>Each refresh retries failed sources and reuses their last good offers, clearly marked stale — a flaky API never blanks your radar.</p>
+        </div>
+        <div class="sources-grid" id="sourcesList" aria-live="polite">
+          <div class="sources-empty">Waiting for a collection run…</div>
+        </div>
+      </div>
+
+      <div class="attrib">
+        <p><strong>Attribution.</strong> Offer metadata from the Epic Games Store, LootScraper (MIT) and GamerPower. Freebie Radar is an independent project and is not affiliated with or endorsed by any storefront or data provider. Store prices and availability can change at any time — always confirm on the store page before claiming.</p>
+        <p class="attrib__links">
+          <a href="data/offers.json">offers.json</a>
+          <span>·</span>
+          <a href="feed.xml">feed.xml</a>
+          <span>·</span>
+          <a href="freebies.ics">freebies.ics</a>
+          <span>·</span>
+          <a href="https://github.com/bipolar703/freebie-radar" target="_blank" rel="noopener noreferrer">Source (MIT)</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── AUTO-CLAIM ───────────────────────── -->
+    <section class="autoclaim" id="autoclaim" aria-labelledby="autoclaimTitle">
+      <div class="autoclaim__copy">
+        <p class="eyebrow">From discovery to claimed</p>
+        <h2 id="autoclaimTitle">Want the checkout <em>too</em>? Pair us with a claimer.</h2>
+        <p>
+          Freebie Radar is deliberately read-only: it never asks for store passwords, never touches checkout, and links only to official claim pages. If you want hands-off claiming on top of our discovery layer, these battle-tested FOSS projects do exactly that — in your own browser or on your own machine.
+        </p>
+        <p class="autoclaim__note">Their licences and store terms are their own. Autonomous claiming can conflict with a storefront’s terms of service — read before enabling.</p>
+      </div>
+      <ul class="autoclaim__list">
+        <li>
+          <a href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">
+            <span class="autoclaim__rank">01</span>
+            <span class="autoclaim__body">
+              <strong>Free Game Claimer <span class="pill">GPL-3.0 · extension</span></strong>
+              <span>Browser extension for Chrome &amp; Firefox that auto-claims Epic, Steam, GOG, IndieGala and Prime Gaming freebies using your existing signed-in session. Works on Android Firefox too.</span>
+            </span>
+            <span class="autoclaim__arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/vogler/free-games-claimer" target="_blank" rel="noopener noreferrer">
+            <span class="autoclaim__rank">02</span>
+            <span class="autoclaim__body">
+              <strong>free-games-claimer <span class="pill">AGPL-3.0 · CLI / Docker</span></strong>
+              <span>Self-hosted Node/Docker scheduler that claims Epic, Prime Gaming and GOG offers and can notify you via Telegram, Discord, ntfy and more.</span>
+            </span>
+            <span class="autoclaim__arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/P-Adamiec/Free-Games-Claimer-Remaster" target="_blank" rel="noopener noreferrer">
+            <span class="autoclaim__rank">03</span>
+            <span class="autoclaim__body">
+              <strong>Free-Games-Claimer-Remaster <span class="pill">AGPL-3.0 · Playwright</span></strong>
+              <span>Extended remaster covering Steam, Epic (desktop + mobile), Prime Gaming, GOG, Microsoft, Legacy Games and Ubisoft. Configure selectively and run on your own hardware.</span>
+            </span>
+            <span class="autoclaim__arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="brand__mark brand__mark--small" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="28" height="28" fill="none"><circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="9" stroke="currentColor" stroke-width="1.6" opacity=".55"/><path d="M20 20 33 9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="27" cy="22.5" r="2.8" fill="currentColor"/></svg>
+      </span>
+      <div>
+        <strong>Freebie Radar</strong>
+        <p>Free games, spotted before they vanish. Independent, ad-free, MIT-licensed.</p>
+      </div>
+    </div>
+    <nav class="footer__links" aria-label="Project links">
+      <a href="https://github.com/bipolar703/freebie-radar" target="_blank" rel="noopener noreferrer">Source code</a>
+      <a href="https://github.com/bipolar703/freebie-radar/blob/main/docs/MCP.md" target="_blank" rel="noopener noreferrer">MCP server</a>
+      <a href="https://github.com/bipolar703/freebie-radar/blob/main/skills/freebie-radar/SKILL.md" target="_blank" rel="noopener noreferrer">Agent skill</a>
+      <a href="https://github.com/bipolar703/freebie-radar/blob/main/docs/CHEATSHEET.md" target="_blank" rel="noopener noreferrer">Cheatsheet</a>
+      <a href="https://github.com/bipolar703/freebie-radar/issues" target="_blank" rel="noopener noreferrer">Report a broken offer</a>
+    </nav>
+    <p class="footer__legal">
+      <span id="footerUpdated">Data synced —</span> · Not affiliated with Epic Games, Valve, GOG, Amazon, itch.io, LootScraper or GamerPower. Offers belong to their respective stores and publishers.
+    </p>
+  </footer>
+
+  <dialog class="detail" id="offerDialog" aria-labelledby="detailTitle">
+    <button class="detail__close" id="detailClose" type="button" aria-label="Close offer details">✕</button>
+    <div id="detailBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <h2>Freebie Radar needs JavaScript for the live UI — but the data is still open.</h2>
+      <p>Read the raw feed at <a href="data/offers.json">data/offers.json</a>, subscribe in any RSS reader at <a href="feed.xml">feed.xml</a>, or import <a href="freebies.ics">freebies.ics</a> into your calendar.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="app/app.js"></script>
+</body>
+</html>

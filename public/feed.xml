@@ -1,0 +1,998 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:freebie-radar:feed</id>
+  <title>Freebie Radar — live free game drops</title>
+  <subtitle>Ad-free radar for free games, DLC and seasonal mystery drops. Updated 2026-12-28T00:50:45.824Z.</subtitle>
+  <updated>2026-12-28T00:50:45.824Z</updated>
+  <author><name>Freebie Radar</name><uri>https://github.com/bipolar703/freebie-radar</uri></author>
+  <link rel="self" type="application/atom+xml" href="https://bipolar703.github.io/freebie-radar/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://bipolar703.github.io/freebie-radar/"/>
+  <rights>Data attributed to Epic Games, LootScraper (MIT) and GamerPower. Feed generator is MIT licensed.</rights>
+  <generator uri="https://bipolar703.github.io/freebie-radar/" version="1.0.0">Freebie Radar</generator>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-monument-valley-3</id>
+    <title>[LIVE] Monument Valley 3 — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://store.epicgames.com/en-US/p/monument-valley-3-e8f642"/>
+    <published>2026-12-27T16:00:00.000Z</published>
+    <updated>2026-12-27T16:05:06.253Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:mystery-drop"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Monument Valley 3 is free on Epic Games Store (Game; PC, Epic Games Store). Worth about €13.99 — yours to keep while the offer lasts. Window: starts 2026-12-27T16:00:00.000Z · ends 2026-12-28T16:00:00.000Z · 15h left. Claim: https://store.epicgames.com/en-US/p/monument-valley-3-e8f642. Confidence: official.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Monument Valley 3&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Begin a thrilling new voyage into an enchanting puzzle world. Navigate optical illusions to bring together a village and guide them to a new home. Set sail for adventure in this new installment of the award-winning Monument Valley game series, exploring an expansive and beautiful world of puzzles. When an apprentice lightkeeper named Noor discovers that the world&amp;apos;s light is fading — and waters rising — she must go on a quest to find a new source of power before her community is lost to the waves&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.epicgames.com/en-US/p/monument-valley-3-e8f642&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: epic-official, lootscraper, gamerpower · Confidence: official&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-avatar-legends-the-fighting-game-tagah-character-pack</id>
+    <title>[LIVE] Avatar Legends: The Fighting Game - Tagah Character Pack — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://store.steampowered.com/app/5557680"/>
+    <published>2026-12-21T17:30:00.000Z</published>
+    <updated>2026-12-21T17:30:33.830Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:loot"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Avatar Legends: The Fighting Game - Tagah Character Pack is free on Steam (Loot; PC). Worth about €28.99 — yours to keep while the offer lasts. Window: starts 2026-12-21T17:30:00.000Z · ends 2026-12-28T17:00:00.000Z · 16h left. Claim: https://store.steampowered.com/app/5557680. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Avatar Legends: The Fighting Game - Tagah Character Pack&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Loot · Platforms: PC&lt;/p&gt;&lt;p&gt;Avatar Legends: The Fighting Game is a fast-paced 1v1 fighter where you battle as your favorite characters from the Avatar franchise. Featuring hand-drawn 2D animation true to the series’ roots, proprietary rollback netcode, and full cross-play for smooth, competitive gameplay.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.steampowered.com/app/5557680&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-avatar-legends-tagah-character-pack</id>
+    <title>[LIVE] Avatar Legends: Tagah Character Pack — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway"/>
+    <published>2026-12-21T12:39:16.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">Avatar Legends: Tagah Character Pack is free on Steam (DLC; PC, Steam). Worth about $6.99 — yours to keep while the offer lasts. Window: ends 2026-12-28T23:59:00.000Z · 23h left. Claim: https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Avatar Legends: Tagah Character Pack&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;A new airbender just dropped into the roster. The Tagah Character Pack (DLC) for Avatar Legends: The Fighting Game is free on Steam until December 27, and claiming it now keeps him forever. Tagah is a powerhouse who commands the skies with long-forgotten airbending techniques, and the pack also includes 10 alternate colors and a unique HUD. Base game required.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:gog-memoria</id>
+    <title>[LIVE] Memoria — free on GOG.com</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/memoria-gog-giveaway"/>
+    <published>2026-12-25T09:38:18.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:gog"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:GOG"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Memoria is free on GOG.com (Game; PC, GOG). Worth about $19.99 — yours to keep while the offer lasts. Window: ends 2026-12-28T23:59:00.000Z · 23h left. Claim: https://www.gamerpower.com/open/memoria-gog-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Memoria&lt;/strong&gt; is free on GOG.com.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, GOG&lt;/p&gt;&lt;p&gt;Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/memoria-gog-giveaway&quot;&gt;Claim it on GOG.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-3on3-freestyle-10th-anniversary-memory-pack-steam</id>
+    <title>[LIVE] 3on3 FreeStyle: 10th Anniversary Memory Pack Steam — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway"/>
+    <published>2026-12-03T08:41:48.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">3on3 FreeStyle: 10th Anniversary Memory Pack Steam is free on Steam (DLC; PC, Steam). Window: ends 2026-12-29T23:59:00.000Z · 47h left. Claim: https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;3on3 FreeStyle: 10th Anniversary Memory Pack Steam&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear! Please note the base game 3on3 FreeStyle: Rebound (free-to-play) is required to enjoy this DLC content.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-the-seven-enchantments</id>
+    <title>[LIVE] The Seven Enchantments — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway"/>
+    <published>2026-12-25T17:02:30.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">The Seven Enchantments is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $9.99 — yours to keep while the offer lasts. Window: ends 2026-12-29T23:59:00.000Z · 47h left. Claim: https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;The Seven Enchantments&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-calico</id>
+    <title>[LIVE] Calico — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://store.epicgames.com/en-US/p/calico-android-83faf9"/>
+    <published>2026-12-24T16:05:00.000Z</published>
+    <updated>2026-12-24T16:05:47.880Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:Android"/>
+    <category term="platform:iOS"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Calico is free on Epic Games Store (Game; Android, iOS, Epic Games Store). Worth about €9.99 — yours to keep while the offer lasts. Window: starts 2026-12-24T16:05:00.000Z · ends 2026-12-31T16:00:00.000Z · 87h left. Claim: https://store.epicgames.com/en-US/p/calico-android-83faf9. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Calico&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: Android, iOS, Epic Games Store&lt;/p&gt;&lt;p&gt;Calico is a low stress day-in-the-life community-sim where you move to a town of magical girls and are given a harrowing yet adorable task: make the town&amp;apos;s cat café active and full of cuddly creatures again! You will journey to a small village of Magical Girls and other fantastical friends to fix up the cat cafe, as well as fill it with furniture, decorations, yummy pastries and most importantly cats!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.epicgames.com/en-US/p/calico-android-83faf9&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper, gamerpower · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-bunnyhop</id>
+    <title>[LIVE] Bunnyhop — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"/>
+    <published>2026-12-14T17:50:51.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Bunnyhop is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $4.99 — yours to keep while the offer lasts. Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Bunnyhop&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you&amp;apos;ll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don&amp;apos;t let this one hop away!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-dave-the-diver-godzilla-content-pack</id>
+    <title>[LIVE] DAVE THE DIVER- Godzilla Content Pack — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway"/>
+    <published>2025-06-28T01:57:48.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">DAVE THE DIVER- Godzilla Content Pack is free on Steam (DLC; PC, Steam). Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;DAVE THE DIVER- Godzilla Content Pack&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Grab your free Godzilla DLC for DAVE THE DIVER on Steam! DAVE THE DIVER - Godzilla Content Pack is a time-limited free DLC, only available until December 31, 2026. Please note the base game DAVE THE DIVER is required to enjoy this content.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-dire-echo</id>
+    <title>[LIVE] Dire Echo — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/dire-echo-itchio-giveaway"/>
+    <published>2026-12-23T14:53:19.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Dire Echo is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $5.99 — yours to keep while the offer lasts. Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/dire-echo-itchio-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Dire Echo&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Explore deep space with this giveaway. Get Dire Echo for free on itch.io, a 3d sci-fi first-person exploration game featuring impressive visuals.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/dire-echo-itchio-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-nightbell</id>
+    <title>[LIVE] NIGHTBELL — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/nightbell-itch-io-giveaway"/>
+    <published>2026-12-23T15:49:40.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">NIGHTBELL is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $3.99 — yours to keep while the offer lasts. Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/nightbell-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;NIGHTBELL&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Download NIGHTBELL for free on Itch.io until December 31 2026. NIGHTBELL is a 3d first person game with a creepy atmosphere. Check it out.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/nightbell-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-rulebound</id>
+    <title>[LIVE] Rulebound — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/rulebound-itch-io-giveaway"/>
+    <published>2026-11-27T18:10:28.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <summary type="text">Rulebound is free on Itch.io (Game; PC, Itch.io). Worth about $6.99 — yours to keep while the offer lasts. Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/rulebound-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Rulebound&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io&lt;/p&gt;&lt;p&gt;Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/rulebound-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-teach-my-little-sister-how-to-drive-playtest</id>
+    <title>[LIVE] Teach My Little Sister How To Drive Playtest — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway"/>
+    <published>2026-12-21T22:20:21.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:playtest"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">Teach My Little Sister How To Drive Playtest is free on Steam (Playtest; PC, Steam). Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Teach My Little Sister How To Drive Playtest&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Playtest · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Alienware Arena is giving away free Steam keys for the multiplayer playtest of Teach My Little Sister How To Drive, a chaotic sim where you&amp;apos;re trapped in the passenger seat. The playtest ends December 31.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-world-of-warships-holiday-pack</id>
+    <title>[LIVE] World of Warships: Holiday Pack — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway"/>
+    <published>2026-12-03T11:36:51.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">World of Warships: Holiday Pack is free on Other stores (DLC; PC). Window: ends 2026-12-31T23:59:00.000Z · 95h left. Claim: https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;World of Warships: Holiday Pack&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC&lt;/p&gt;&lt;p&gt;Celebrate the holiday season with a free Tier IX warship of your choice, a bonus bundle and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever. New players only!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-dead-by-daylight-100k-bloodpoints</id>
+    <title>[LIVE] Dead by Daylight 100k Bloodpoints — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway"/>
+    <published>2026-10-30T14:26:20.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Dead by Daylight 100k Bloodpoints is free on Other stores (DLC; PC). Window: ends 2026-12-31T23:59:59.000Z · 95h left. Claim: https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Dead by Daylight 100k Bloodpoints&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC&lt;/p&gt;&lt;p&gt;Grab your free Dead by Daylight 100k Bloodpoints Key and unlock 100.000 Bloodpoints (in-game currency)! Please note that 10 ARP (Arena Rewards Points) are required to claim this key.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-madness-inside</id>
+    <title>[LIVE] Madness Inside — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/madness-inside-itch-io-giveaway"/>
+    <published>2026-12-23T09:03:43.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Madness Inside is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $6.99 — yours to keep while the offer lasts. Window: ends 2026-12-31T23:59:59.000Z · 95h left. Claim: https://www.gamerpower.com/open/madness-inside-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Madness Inside&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/madness-inside-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-hotdog-killer</id>
+    <title>[LIVE] Hotdog Killer — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway"/>
+    <published>2026-12-25T09:37:18.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <summary type="text">Hotdog Killer is free on Itch.io (Game; PC, Itch.io). Worth about $3.50 — yours to keep while the offer lasts. Window: ends 2027-01-01T23:59:00.000Z · 119h left. Claim: https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Hotdog Killer&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io&lt;/p&gt;&lt;p&gt;Hotdog Killer is exactly as silly as it sounds. It&amp;apos;s free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-liminal-lane</id>
+    <title>[LIVE] Liminal Lane — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway"/>
+    <published>2026-12-23T14:20:40.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Liminal Lane is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $1.99 — yours to keep while the offer lasts. Window: ends 2027-01-01T23:59:00.000Z · 119h left. Claim: https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Liminal Lane&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-liminal-space-holiday</id>
+    <title>[LIVE] Liminal Space Holiday — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway"/>
+    <published>2026-12-23T09:13:46.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Liminal Space Holiday is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $3 — yours to keep while the offer lasts. Window: ends 2027-01-01T23:59:00.000Z · 119h left. Claim: https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Liminal Space Holiday&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-sleep-demon</id>
+    <title>[LIVE] Sleep Demon — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/sleep-demon-itchio-giveaway"/>
+    <published>2026-07-01T20:24:19.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Sleep Demon is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $1.99 — yours to keep while the offer lasts. Window: ends 2027-01-01T23:59:00.000Z · 119h left. Claim: https://www.gamerpower.com/open/sleep-demon-itchio-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Sleep Demon&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/sleep-demon-itchio-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-the-lost-painter</id>
+    <title>[LIVE] The Lost Painter — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway"/>
+    <published>2026-12-23T08:07:10.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">The Lost Painter is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $2.99 — yours to keep while the offer lasts. Window: ends 2027-01-01T23:59:00.000Z · 119h left. Claim: https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;The Lost Painter&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-together-after-dark</id>
+    <title>[LIVE] Together After Dark — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"/>
+    <published>2026-12-25T21:16:39.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <summary type="text">Together After Dark is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $2.99 — yours to keep while the offer lasts. Window: ends 2027-01-02T23:59:00.000Z · 143h left. Claim: https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Together After Dark&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-courier-of-the-dead</id>
+    <title>[LIVE] Courier of the Dead — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"/>
+    <published>2026-12-15T18:42:05.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Courier of the Dead is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $6.99 — yours to keep while the offer lasts. Window: ends 2027-01-03T23:59:00.000Z · 167h left. Claim: https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Courier of the Dead&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-the-holiday-express</id>
+    <title>[LIVE] The Holiday Express — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://store.steampowered.com/app/222621"/>
+    <published>2026-12-17T19:02:00.000Z</published>
+    <updated>2026-12-17T19:02:13.485Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:loot"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">The Holiday Express is free on Steam (Loot; PC). Window: starts 2026-12-17T19:02:00.000Z · ends 2027-01-04T18:00:00.000Z · 185h left. Claim: https://store.steampowered.com/app/222621. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;The Holiday Express&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Loot · Platforms: PC&lt;/p&gt;&lt;p&gt;All Aboard the Holiday Express! &amp;apos;Twas the night before Christmas, when all through the house, not a creature was stirring, not even a mouse. The stockings were hung by the chimney with care. A train shot by as fast as a hare! Get yourself the Richie Rails &amp;apos;Electric&amp;apos; Holiday Express.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.steampowered.com/app/222621&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-train-sim-world-7-metrolink-holiday-train-pack</id>
+    <title>[LIVE] Train Sim World® 7 - Metrolink Holiday Train Pack — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://store.steampowered.com/app/4680240"/>
+    <published>2026-12-17T19:02:00.000Z</published>
+    <updated>2026-12-17T19:02:17.072Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Train Sim World® 7 - Metrolink Holiday Train Pack is free on Steam (DLC; PC, Steam). Worth about €49.99 — yours to keep while the offer lasts. Window: starts 2026-12-17T19:02:00.000Z · ends 2027-01-04T18:00:00.000Z · 185h left. Claim: https://store.steampowered.com/app/4680240. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Train Sim World® 7 - Metrolink Holiday Train Pack&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;All aboard the holiday express, Southern California style! The Metrolink Holiday Train Pack (DLC) for Train Sim World 7 is free to keep on Steam until January 4, 2027, as part of Dovetail&amp;apos;s holiday gifts. Deck out your Metrolink trains with festive decorations and liveries for the San Bernardino Line. Please note you need the Train Sim World 7 base game and the San Bernardino Line route to actually use it.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.steampowered.com/app/4680240&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper, gamerpower · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-train-simulator-classic-the-holiday-express</id>
+    <title>[LIVE] Train Simulator Classic: The Holiday Express — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway"/>
+    <published>2026-12-17T13:51:53.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Train Simulator Classic: The Holiday Express is free on Steam (DLC; PC, Steam). Worth about $6.99 — yours to keep while the offer lasts. Window: ends 2027-01-04T23:59:00.000Z · 191h left. Claim: https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Train Simulator Classic: The Holiday Express&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;All aboard the tiny Christmas train! Train Simulator Classic - The Holiday Express (DLC) is free to keep on Steam until January 4, 2027, and the base game is not required to play this game. Drive the Richie Rails Holiday Express around a living room, complete seasonal missions, and watch out for the mouse hole.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-easy-as-pi</id>
+    <title>[LIVE] Easy as Pi — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway"/>
+    <published>2026-12-23T09:42:34.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Easy as Pi is free on Itch.io (Game; PC, Itch.io). Worth about $3.14 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:00.000Z · 215h left. Claim: https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Easy as Pi&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io&lt;/p&gt;&lt;p&gt;Easy as Pi is a tiny puzzle game about... pi, obviously. It&amp;apos;s free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-labyrinthine-dreams</id>
+    <title>[LIVE] Labyrinthine Dreams — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway"/>
+    <published>2026-12-25T09:37:18.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Labyrinthine Dreams is free on Itch.io (Game; PC, Itch.io). Worth about $5 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:00.000Z · 215h left. Claim: https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Labyrinthine Dreams&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io&lt;/p&gt;&lt;p&gt;Labyrinthine Dreams is a puzzle adventure through Beth&amp;apos;s dreams and nightmares. It&amp;apos;s free on itch.io during the winter sale. Work through the mazes and figure out what&amp;apos;s haunting her.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-maze-burrow</id>
+    <title>[LIVE] Maze Burrow — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway"/>
+    <published>2026-12-23T08:01:47.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Maze Burrow is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $2.99 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:00.000Z · 215h left. Claim: https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Maze Burrow&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-what-happened-to-squad-7</id>
+    <title>[LIVE] What Happened to Squad 7 — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway"/>
+    <published>2026-12-25T08:37:00.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">What Happened to Squad 7 is free on Itch.io (Game; PC, Itch.io). Worth about $1.99 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:00.000Z · 215h left. Claim: https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;What Happened to Squad 7&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io&lt;/p&gt;&lt;p&gt;What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It&amp;apos;s free on itch.io during the winter sale. Dig into what happened to them — if you dare.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-assassin-at-crimson-keep</id>
+    <title>[LIVE] Assassin at Crimson Keep — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/assassin-at-crimson-keep"/>
+    <published>2026-12-23T09:20:43.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Assassin at Crimson Keep is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $4.99 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:59.000Z · 215h left. Claim: https://www.gamerpower.com/open/assassin-at-crimson-keep. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Assassin at Crimson Keep&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/assassin-at-crimson-keep&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:itch-will-glow-the-wisp</id>
+    <title>[LIVE] Will Glow the Wisp — free on Itch.io</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/will-glow-the-wisp-itchio"/>
+    <published>2026-12-11T10:38:44.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:itch"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Itch.io"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Will Glow the Wisp is free on Itch.io (Game; PC, Itch.io, DRM-Free). Worth about $2.99 — yours to keep while the offer lasts. Window: ends 2027-01-05T23:59:59.000Z · 215h left. Claim: https://www.gamerpower.com/open/will-glow-the-wisp-itchio. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Will Glow the Wisp&lt;/strong&gt; is free on Itch.io.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Itch.io, DRM-Free&lt;/p&gt;&lt;p&gt;Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/will-glow-the-wisp-itchio&quot;&gt;Claim it on Itch.io&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-bloodshed</id>
+    <title>[LIVE] Bloodshed — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&amp;ingress=amzn&amp;ref_=SM_Bloodshed_S01_FGWP_CRWN"/>
+    <published>2026-12-03T18:00:00.000Z</published>
+    <updated>2026-12-03T18:00:51.558Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Bloodshed is free on Amazon Prime Gaming (Game; PC). Worth about €12.99 — yours to keep while the offer lasts. Window: starts 2026-12-03T18:00:00.000Z · ends 2027-01-06T00:00:00.000Z · 215h left. Claim: https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&amp;ingress=amzn&amp;ref_=SM_Bloodshed_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Bloodshed&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;BLOODSHED is an exhilarating fusion of Score Chasing gameplay and Roguelite elements, combined with lightning-fast and captivating, retro-styled first-person shooter action.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&amp;amp;ingress=amzn&amp;amp;ref_=SM_Bloodshed_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-warhammer-40-000-space-marine-master-crafted-edition</id>
+    <title>[LIVE] Warhammer 40,000: Space Marine: Master Crafted Edition — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&amp;ingress=amzn&amp;ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN"/>
+    <published>2026-12-03T18:00:00.000Z</published>
+    <updated>2026-12-03T18:00:49.242Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Warhammer 40,000: Space Marine: Master Crafted Edition is free on Amazon Prime Gaming (Game; PC). Worth about €39.99 — yours to keep while the offer lasts. Window: starts 2026-12-03T18:00:00.000Z · ends 2027-01-06T00:00:00.000Z · 215h left. Claim: https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&amp;ingress=amzn&amp;ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Warhammer 40,000: Space Marine: Master Crafted Edition&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;Warhammer 40,000: Space Marine returns. Enhanced for a new generation! Enjoy quality of life &amp;amp; graphical improvements that take the Warhammer 40,000: Space Marine experience to the next level.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&amp;amp;ingress=amzn&amp;amp;ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-epic-extras</id>
+    <title>[LIVE] Epic Extras — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/epic-extras-epic-games-giveaway"/>
+    <published>2026-12-17T13:08:57.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Epic Extras is free on Epic Games Store (DLC; PC, Epic Games Store). Window: ends 2027-01-07T23:59:00.000Z · 263h left. Claim: https://www.gamerpower.com/open/epic-extras-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Epic Extras&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Epic is handing out holiday loot. The Epic Extras Giveaway is free until January 7, 2027 on the Epic Games Store, with 15 free add-ons to claim, including one month of Discord Nitro, the Snug Sundae outfit for Fall Guys, and the Yuletide Frost Boost for Rocket League and more. Games with free add-ons: Arknights: Endfield (Epic Special Bundle), Discord (Discord Nitro), Fall Guys (Snug Sundae), Vampir (2026 Epic Holiday Special Package), Firestone (Firestone Holiday Giveaway), Idle Champions (Snow&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/epic-extras-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-warbreeds</id>
+    <title>[LIVE] WarBreeds — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?ingress=amzn&amp;ref_=SM_WarBreeds_S01_FGWP_CRWN"/>
+    <published>2026-10-08T18:00:00.000Z</published>
+    <updated>2026-10-08T18:00:41.321Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">WarBreeds is free on Amazon Prime Gaming (Game; PC). Worth about €5.99 — yours to keep while the offer lasts. Window: starts 2026-10-08T18:00:00.000Z · ends 2027-01-08T00:00:00.000Z · 263h left. Claim: https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?ingress=amzn&amp;ref_=SM_WarBreeds_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;WarBreeds&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;WarBreeds is a Real Time Strategy game developed by Red Orb. Warbreeds was notable for its customizable units which provided over 35,000 unique combinations.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4?ingress=amzn&amp;amp;ref_=SM_WarBreeds_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-path-of-exile-2-conquerors-of-wraeclast-mystery-box</id>
+    <title>[LIVE] Path of Exile 2: Conquerors of Wraeclast Mystery Box — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway"/>
+    <published>2026-12-25T19:57:38.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <category term="platform:Epic Games Store"/>
+    <category term="platform:Playstation 5"/>
+    <category term="platform:Xbox Series X|S"/>
+    <summary type="text">Path of Exile 2: Conquerors of Wraeclast Mystery Box is free on Steam (DLC; PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S). Window: ends 2027-01-08T23:59:00.000Z · 287h left. Claim: https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Path of Exile 2: Conquerors of Wraeclast Mystery Box&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S&lt;/p&gt;&lt;p&gt;Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigger it and the box lands in your Microtransaction Stash.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-pinlody-midnight-gold</id>
+    <title>[LIVE] PInlody Midnight Gold — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"/>
+    <published>2026-12-09T20:59:19.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <summary type="text">PInlody Midnight Gold is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $4.99 — yours to keep while the offer lasts. Window: ends 2027-01-09T23:59:00.000Z · 311h left. Claim: https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;PInlody Midnight Gold&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-wondering-heart</id>
+    <title>[LIVE] Wondering Heart — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"/>
+    <published>2026-12-09T20:50:37.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <summary type="text">Wondering Heart is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $4.99 — yours to keep while the offer lasts. Window: ends 2027-01-09T23:59:00.000Z · 311h left. Claim: https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Wondering Heart&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-two-skateboards-driving-simulator</id>
+    <title>[LIVE] Two Skateboards Driving Simulator — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway"/>
+    <published>2026-12-27T18:24:52.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Epic Games Store"/>
+    <summary type="text">Two Skateboards Driving Simulator is free on Epic Games Store (Game; PC, Epic Games Store). Worth about $1.79 — yours to keep while the offer lasts. Window: ends 2027-01-10T23:59:00.000Z · 335h left. Claim: https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Two Skateboards Driving Simulator&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, Epic Games Store&lt;/p&gt;&lt;p&gt;Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that&amp;apos;s exactly as chaotic as it sounds. Claim it before January 10, 2027 and it&amp;apos;s yours to keep.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-world-of-tanks-holiday-ops-bonus-code</id>
+    <title>[LIVE] World of Tanks Holiday Ops Bonus Code — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway"/>
+    <published>2026-12-09T14:05:51.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">World of Tanks Holiday Ops Bonus Code is free on Other stores (DLC; PC). Window: ends 2027-01-11T23:59:00.000Z · 359h left. Claim: https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;World of Tanks Holiday Ops Bonus Code&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC&lt;/p&gt;&lt;p&gt;Claim your free World of Tanks Holiday Ops Bonus Code and unlock a Tier VIII British Premium heavy tank for 7 days! Plus more!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-abriss-build-to-destroy</id>
+    <title>[LIVE] Abriss: Build to Destroy — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&amp;ingress=amzn&amp;ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN"/>
+    <published>2026-12-10T19:00:00.000Z</published>
+    <updated>2026-12-10T19:00:39.692Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Abriss: Build to Destroy is free on Amazon Prime Gaming (Game; PC). Worth about €14.99 — yours to keep while the offer lasts. Window: starts 2026-12-10T19:00:00.000Z · ends 2027-01-13T00:00:00.000Z · 383h left. Claim: https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&amp;ingress=amzn&amp;ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Abriss: Build to Destroy&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;Abriss is an atmospheric physics-destruction building game. Build structures from parts to let them crash into your targets. Unlock new parts, destroy more, witness entropy at its worst in digital-brutalist cityscapes. Build to destroy.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?g=s&amp;amp;ingress=amzn&amp;amp;ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-the-coma-2b-catacomb</id>
+    <title>[LIVE] The Coma 2B: Catacomb — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&amp;ingress=amzn&amp;ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN"/>
+    <published>2026-12-17T19:00:00.000Z</published>
+    <updated>2026-12-17T19:00:35.802Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">The Coma 2B: Catacomb is free on Amazon Prime Gaming (Game; PC). Worth about €14.99 — yours to keep while the offer lasts. Window: starts 2026-12-17T19:00:00.000Z · ends 2027-01-20T00:00:00.000Z · 551h left. Claim: https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&amp;ingress=amzn&amp;ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;The Coma 2B: Catacomb&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;The Coma 2B: Catacomb is a Korean survival horror adventure. It is a back story of the previous game The Coma 2: Vicious Sisters, and a story bridge of all series. You are back in game as Youngho Choi, the main protagonist of The Coma 1, you must venture from the mirror dimension of reality to survive. What happened between The Coma 1 and The Coma 2? The answer is in here. Immerse yourself in the warped Sehwa district as you encounter an engaging cast of characters, solve puzzles, discover revea&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&amp;amp;ingress=amzn&amp;amp;ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:amazon-unrailed</id>
+    <title>[LIVE] Unrailed! — free on Amazon Prime Gaming</title>
+    <link rel="alternate" type="text/html" href="https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&amp;ingress=amzn&amp;ref_=SM_Unrailed_S01_FGWP_CRWN"/>
+    <published>2026-12-22T19:00:00.000Z</published>
+    <updated>2026-12-22T19:00:35.937Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:amazon"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Unrailed! is free on Amazon Prime Gaming (Game; PC). Worth about €19.99 — yours to keep while the offer lasts. Window: starts 2026-12-22T19:00:00.000Z · ends 2027-01-25T00:00:00.000Z · 671h left. Claim: https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&amp;ingress=amzn&amp;ref_=SM_Unrailed_S01_FGWP_CRWN. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Unrailed!&lt;/strong&gt; is free on Amazon Prime Gaming.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;Unrailed! is all about getting an unstoppable train safely to the station through a variety of procedurally generated maps, both weird and wonderful in online multiplayer, local multiplayer or versus mode.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&amp;amp;ingress=amzn&amp;amp;ref_=SM_Unrailed_S01_FGWP_CRWN&quot;&gt;Claim it on Amazon Prime Gaming&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-007-first-light-ops-radiant-outfit</id>
+    <title>[LIVE] 007 First Light: Ops Radiant Outfit — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway"/>
+    <published>2026-05-27T12:27:07.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Playstation 5"/>
+    <category term="platform:Xbox Series X|S"/>
+    <category term="platform:Nintendo Switch"/>
+    <summary type="text">007 First Light: Ops Radiant Outfit is free on Other stores (DLC; PC, Playstation 5, Xbox Series X|S, Nintendo Switch). Window: ends 2027-05-27T23:59:00.000Z · 3623h left. Claim: https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;007 First Light: Ops Radiant Outfit&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Playstation 5, Xbox Series X|S, Nintendo Switch&lt;/p&gt;&lt;p&gt;Redeem the 007 First Light: Ops Radiant Outfit Key to unlock the Ops Radiant outfit for 007. Please note this giveaway requires 5 ARP (Alienware Rewards Points) to claim a key. Fortunately, you can earn ARP daily for free.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-crystal-saga-nova-free-gift-pack-keys</id>
+    <title>[LIVE] Crystal Saga Nova: Free Gift Pack Keys — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys"/>
+    <published>2026-06-23T12:28:17.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Crystal Saga Nova: Free Gift Pack Keys is free on Other stores (DLC; PC). Window: ends 2028-01-01T23:59:00.000Z · 8879h left. Claim: https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Crystal Saga Nova: Free Gift Pack Keys&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC&lt;/p&gt;&lt;p&gt;Claim your free Crystal Saga Nova Gift Pack key and unlock free in-game items including Dragon Coins and more!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-ancient-evil</id>
+    <title>[LIVE] ANCIENT EVIL — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/ancient-evil-pc-giveaway"/>
+    <published>2026-10-26T11:04:23.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">ANCIENT EVIL is free on IndieGala (Game; PC, DRM-Free). Worth about $4.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/ancient-evil-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;ANCIENT EVIL&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/ancient-evil-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-battle-ram</id>
+    <title>[LIVE] Battle Ram — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/battle-ram-pc-giveaway"/>
+    <published>2026-09-02T09:51:31.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Battle Ram is free on IndieGala (Game; PC, DRM-Free). Worth about $29.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/battle-ram-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Battle Ram&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/battle-ram-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-best-plumber</id>
+    <title>[LIVE] Best Plumber — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/best-plumber-pc-giveaway"/>
+    <published>2026-09-25T13:41:01.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Best Plumber is free on IndieGala (Game; PC, DRM-Free). Worth about $29.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/best-plumber-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Best Plumber&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/best-plumber-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-everwind-aw-51-pack-steam</id>
+    <title>[LIVE] Everwind AW-51 Pack Steam — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway"/>
+    <published>2026-10-06T10:44:38.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">Everwind AW-51 Pack Steam is free on Steam (DLC; PC, Steam). Claim: https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Everwind AW-51 Pack Steam&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Claim your free Everwind AW-51 Pack Steam Key! Please note that this DLC giveaway requires the base game and 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP for free every day simply by logging into the website.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-exit-limbo-opening</id>
+    <title>[LIVE] Exit Limbo: Opening — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/exit-limbo-opening-pc"/>
+    <published>2026-12-25T08:36:43.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Exit Limbo: Opening is free on IndieGala (Game; PC, DRM-Free). Worth about $6.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/exit-limbo-opening-pc. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Exit Limbo: Opening&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/exit-limbo-opening-pc&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:fab-frostscape</id>
+    <title>[LIVE] Frostscape — free on Fab</title>
+    <link rel="alternate" type="text/html" href="https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438"/>
+    <published>2026-12-15T15:15:00.000Z</published>
+    <updated>2026-12-15T15:15:10.947Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:fab"/>
+    <category term="type:asset"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Frostscape is free on Fab (Asset; PC). Window: starts 2026-12-15T15:15:00.000Z. Claim: https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Frostscape&lt;/strong&gt; is free on Fab.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Asset · Platforms: PC&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.fab.com/listings/d998e898-995e-4287-a765-7f60df233438&quot;&gt;Claim it on Fab&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:fab-inspection-system-pro-by-moonville</id>
+    <title>[LIVE] Inspection System Pro by Moonville — free on Fab</title>
+    <link rel="alternate" type="text/html" href="https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d"/>
+    <published>2026-12-15T15:15:00.000Z</published>
+    <updated>2026-12-15T15:15:10.946Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:fab"/>
+    <category term="type:asset"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Inspection System Pro by Moonville is free on Fab (Asset; PC). Window: starts 2026-12-15T15:15:00.000Z. Claim: https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Inspection System Pro by Moonville&lt;/strong&gt; is free on Fab.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Asset · Platforms: PC&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.fab.com/listings/26d11592-c261-4c4f-be68-30f25f0d837d&quot;&gt;Claim it on Fab&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-kettlebell-inferno-hotel-afterimage-effect</id>
+    <title>[LIVE] Kettlebell: Inferno Hotel Afterimage Effect — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway"/>
+    <published>2026-11-10T13:29:13.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">Kettlebell: Inferno Hotel Afterimage Effect is free on Other stores (DLC; PC). Claim: https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Kettlebell: Inferno Hotel Afterimage Effect&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC&lt;/p&gt;&lt;p&gt;Claim your free Kettlebell: Inferno Hotel Afterimage Effect Key! Please note that this giveaway requires 10 ARP (Arena Reward Points) to claim a key.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-last-room</id>
+    <title>[LIVE] Last Room — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/last-room-pc-giveaway"/>
+    <published>2026-10-19T11:58:10.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Last Room is free on IndieGala (Game; PC, DRM-Free). Worth about $29.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/last-room-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Last Room&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/last-room-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-let-my-family-in-playtest</id>
+    <title>[LIVE] Let My Family In Playtest — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway"/>
+    <published>2026-12-21T22:13:01.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:playtest"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">Let My Family In Playtest is free on Steam (Playtest; PC, Steam). Claim: https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Let My Family In Playtest&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Playtest · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Family comes first, but should they come in? Alienware Arena is giving away free Steam playtest keys for Let My Family In, a bunker gatekeeper simulator set during an impending nuclear collapse. Investigate desperate survivors, decide who deserves entry, and build a colony that can survive for generations. Keys are limited, so grab one while they last.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-my-darkest-witch</id>
+    <title>[LIVE] My Darkest Witch — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"/>
+    <published>2026-10-30T13:33:46.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">My Darkest Witch is free on IndieGala (Game; PC, DRM-Free). Worth about $4.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;My Darkest Witch&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:indiegala-mysterious-house</id>
+    <title>[LIVE] Mysterious House — free on IndieGala</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/mysterious-house-pc-giveaway"/>
+    <published>2026-11-27T08:53:52.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:indiegala"/>
+    <category term="type:game"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:DRM-Free"/>
+    <summary type="text">Mysterious House is free on IndieGala (Game; PC, DRM-Free). Worth about $0.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/mysterious-house-pc-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Mysterious House&lt;/strong&gt; is free on IndieGala.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Game · Platforms: PC, DRM-Free&lt;/p&gt;&lt;p&gt;Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/mysterious-house-pc-giveaway&quot;&gt;Claim it on IndieGala&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-ride-6-welcome-bikes-pack-steam</id>
+    <title>[LIVE] RIDE 6 Welcome Bikes Pack Steam — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway"/>
+    <published>2026-09-21T12:46:10.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">RIDE 6 Welcome Bikes Pack Steam is free on Steam (DLC; PC, Steam). Worth about $2.99 — yours to keep while the offer lasts. Claim: https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;RIDE 6 Welcome Bikes Pack Steam&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Claim your free RIDE 6 Welcome Bikes Pack (DLC) Steam Key and unlock three unique bikes. Please note the base game is required to enjoy this DLC content plus 10 ARP (Arena Reward Points).&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:steam-scallywags-playtest-steam</id>
+    <title>[LIVE] Scallywags Playtest Steam — free on Steam</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway"/>
+    <published>2026-10-05T14:55:52.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:steam"/>
+    <category term="type:playtest"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Steam"/>
+    <summary type="text">Scallywags Playtest Steam is free on Steam (Playtest; PC, Steam). Claim: https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Scallywags Playtest Steam&lt;/strong&gt; is free on Steam.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Playtest · Platforms: PC, Steam&lt;/p&gt;&lt;p&gt;Claim your free Scallywags Playtest Steam Key and join the early access!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway&quot;&gt;Claim it on Steam&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:other-the-witcher-3-wild-hunt-remastered-scarlet-crest-armor</id>
+    <title>[LIVE] The Witcher 3: Wild Hunt Remastered- Scarlet Crest Armor — free on Other stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway"/>
+    <published>2026-09-29T08:20:56.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:other"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Playstation 5"/>
+    <category term="platform:Xbox Series X|S"/>
+    <category term="platform:Nintendo Switch"/>
+    <summary type="text">The Witcher 3: Wild Hunt Remastered- Scarlet Crest Armor is free on Other stores (DLC; PC, Playstation 5, Xbox Series X|S, Nintendo Switch). Claim: https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;The Witcher 3: Wild Hunt Remastered- Scarlet Crest Armor&lt;/strong&gt; is free on Other stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Playstation 5, Xbox Series X|S, Nintendo Switch&lt;/p&gt;&lt;p&gt;CD PROJEKT RED has prepared a selection of in-game goodies for The Witcher 3: Wild Hunt. Just connect your CD PROJEKT RED Account to claim them!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway&quot;&gt;Claim it on Other stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:fab-vlgs-2d-sidescroller-framework</id>
+    <title>[LIVE] VLGS 2D Sidescroller Framework — free on Fab</title>
+    <link rel="alternate" type="text/html" href="https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe"/>
+    <published>2026-12-15T15:15:00.000Z</published>
+    <updated>2026-12-15T15:15:10.947Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:fab"/>
+    <category term="type:asset"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <summary type="text">VLGS 2D Sidescroller Framework is free on Fab (Asset; PC). Window: starts 2026-12-15T15:15:00.000Z. Claim: https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe. Confidence: curated.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;VLGS 2D Sidescroller Framework&lt;/strong&gt; is free on Fab.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: Asset · Platforms: PC&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.fab.com/listings/b8f645bf-b94b-4fcb-b83f-e9a1dd0b5bbe&quot;&gt;Claim it on Fab&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: lootscraper · Confidence: curated&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:mobile-warframe-igaro-syandana-and-ice-colour-picker-pack</id>
+    <title>[LIVE] Warframe Igaro Syandana and Ice Colour Picker Pack — free on Mobile stores</title>
+    <link rel="alternate" type="text/html" href="https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway"/>
+    <published>2026-09-23T13:46:52.000Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:mobile"/>
+    <category term="type:dlc"/>
+    <category term="status:live"/>
+    <category term="platform:PC"/>
+    <category term="platform:Playstation 5"/>
+    <category term="platform:Xbox Series X|S"/>
+    <category term="platform:Playstation 4"/>
+    <category term="platform:Xbox One"/>
+    <category term="platform:Android"/>
+    <category term="platform:iOS"/>
+    <summary type="text">Warframe Igaro Syandana and Ice Colour Picker Pack is free on Mobile stores (DLC; PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS). Claim: https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway. Confidence: aggregator.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Warframe Igaro Syandana and Ice Colour Picker Pack&lt;/strong&gt; is free on Mobile stores.&lt;/p&gt;&lt;p&gt;Status: LIVE · Type: DLC · Platforms: PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS&lt;/p&gt;&lt;p&gt;Claim your free Warframe Igaro Syandana and Ice Colour Picker Pack Key via Alienware Arena!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway&quot;&gt;Claim it on Mobile stores&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: gamerpower · Confidence: aggregator&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:freebie-radar:offer:epic-mystery-game-13-holiday-sale-2026</id>
+    <title>[UPCOMING] Mystery Game 13 - Holiday Sale 2026 — free on Epic Games Store</title>
+    <link rel="alternate" type="text/html" href="https://store.epicgames.com/en-US/free-games"/>
+    <published>2026-12-28T00:50:45.824Z</published>
+    <updated>2026-12-28T00:50:45.824Z</updated>
+    <author><name>Freebie Radar</name></author>
+    <category term="store:epic"/>
+    <category term="type:game"/>
+    <category term="status:upcoming"/>
+    <category term="platform:PC"/>
+    <category term="tag:mystery-drop"/>
+    <category term="tag:seasonal"/>
+    <summary type="text">Mystery Game 13 - Holiday Sale 2026 is free on Epic Games Store (Game; PC). Window: starts 2026-12-28T16:00:00.000Z · ends 2026-12-29T16:00:00.000Z · 39h left. Claim: https://store.epicgames.com/en-US/free-games. Confidence: official.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Mystery Game 13 - Holiday Sale 2026&lt;/strong&gt; is free on Epic Games Store.&lt;/p&gt;&lt;p&gt;Status: UPCOMING · Type: Game · Platforms: PC&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.epicgames.com/en-US/free-games&quot;&gt;Claim it on Epic Games Store&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;small&gt;Sources: epic-official · Confidence: official&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

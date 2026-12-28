@@ -1,0 +1,909 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freebie Radar//Freebie Radar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Freebie Radar — Free Game Deadlines
+X-WR-CALDESC:Drop starts and last-chance reminders for live and upcoming fr
+ ee game offers. Times are UTC.
+X-WR-CALSRC:https://bipolar703.github.io/freebie-radar/freebies.ics
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+URL:https://bipolar703.github.io/freebie-radar/freebies.ics
+SOURCE:https://bipolar703.github.io/freebie-radar/
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-monument-valley-3@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261228T150000Z
+DTEND:20261228T160000Z
+SUMMARY:Last chance: Monument Valley 3 — Epic Games Store
+DESCRIPTION:Free offer expires 2026-12-28T16:00:00.000Z. Worth about €13.
+ 99. Claim: https://store.epicgames.com/en-US/p/monument-valley-3-e8f642 So
+ urces: epic-official\, lootscraper\, gamerpower.
+URL:https://store.epicgames.com/en-US/p/monument-valley-3-e8f642
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Monument Valley 3 expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-avatar-legends-the-fighting-game-tagah-c
+ haracter-pack@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261228T160000Z
+DTEND:20261228T170000Z
+SUMMARY:Last chance: Avatar Legends: The Fighting Game - Tagah Character Pa
+ ck — Steam
+DESCRIPTION:Free offer expires 2026-12-28T17:00:00.000Z. Worth about €28.
+ 99. Claim: https://store.steampowered.com/app/5557680 Sources: lootscraper
+ .
+URL:https://store.steampowered.com/app/5557680
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Avatar Legends: The Fighting Game - Tagah Character Pack expire
+ s in 30 minutes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-drop-epic-mystery-game-13-holiday-sale-2026@bipolar703.gi
+ thub.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261228T160000Z
+DTEND:20261228T170000Z
+SUMMARY:Free drop: Mystery Game 13 - Holiday Sale 2026 — Epic Games Store
+DESCRIPTION:New free drop on Epic Games Store. Claim: https://store.epicgam
+ es.com/en-US/free-games Sources: epic-official.
+URL:https://store.epicgames.com/en-US/free-games
+CATEGORIES:Freebie Radar,Drop
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Mystery Game 13 - Holiday Sale 2026 is now free on Epic Games S
+ tore
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-avatar-legends-tagah-character-pack@bipo
+ lar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261228T225900Z
+DTEND:20261228T235900Z
+SUMMARY:Last chance: Avatar Legends: Tagah Character Pack — Steam
+DESCRIPTION:Free offer expires 2026-12-28T23:59:00.000Z. Worth about $6.99.
+  Claim: https://www.gamerpower.com/open/avatar-legends-the-fighting-game-t
+ agah-character-pack-steam-dlc-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-
+ character-pack-steam-dlc-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Avatar Legends: Tagah Character Pack expires in 30 minutes on S
+ team
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-gog-memoria@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261228T225900Z
+DTEND:20261228T235900Z
+SUMMARY:Last chance: Memoria — GOG.com
+DESCRIPTION:Free offer expires 2026-12-28T23:59:00.000Z. Worth about $19.99
+ . Claim: https://www.gamerpower.com/open/memoria-gog-giveaway Sources: gam
+ erpower.
+URL:https://www.gamerpower.com/open/memoria-gog-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Memoria expires in 30 minutes on GOG.com
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-mystery-game-13-holiday-sale-2026@bipolar
+ 703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261229T150000Z
+DTEND:20261229T160000Z
+SUMMARY:Last chance: Mystery Game 13 - Holiday Sale 2026 — Epic Games Sto
+ re
+DESCRIPTION:Free offer expires 2026-12-29T16:00:00.000Z. Claim: https://sto
+ re.epicgames.com/en-US/free-games Sources: epic-official.
+URL:https://store.epicgames.com/en-US/free-games
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Mystery Game 13 - Holiday Sale 2026 expires in 30 minutes on Ep
+ ic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-3on3-freestyle-10th-anniversary-memory-p
+ ack-steam@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261229T225900Z
+DTEND:20261229T235900Z
+SUMMARY:Last chance: 3on3 FreeStyle: 10th Anniversary Memory Pack Steam —
+  Steam
+DESCRIPTION:Free offer expires 2026-12-29T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giv
+ eaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-
+ pack-steam-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:3on3 FreeStyle: 10th Anniversary Memory Pack Steam expires in 3
+ 0 minutes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-the-seven-enchantments@bipolar703.github.
+ io
+DTSTAMP:20261228T005045Z
+DTSTART:20261229T225900Z
+DTEND:20261229T235900Z
+SUMMARY:Last chance: The Seven Enchantments — Epic Games Store
+DESCRIPTION:Free offer expires 2026-12-29T23:59:00.000Z. Worth about $9.99.
+  Claim: https://www.gamerpower.com/open/the-seven-enchantments-epic-games-
+ giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/the-seven-enchantments-epic-games-givea
+ way
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:The Seven Enchantments expires in 30 minutes on Epic Games Stor
+ e
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-calico@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T150000Z
+DTEND:20261231T160000Z
+SUMMARY:Last chance: Calico — Epic Games Store
+DESCRIPTION:Free offer expires 2026-12-31T16:00:00.000Z. Worth about €9.9
+ 9. Claim: https://store.epicgames.com/en-US/p/calico-android-83faf9 Source
+ s: lootscraper\, gamerpower.
+URL:https://store.epicgames.com/en-US/p/calico-android-83faf9
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Calico expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-bunnyhop@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: Bunnyhop — Epic Games Store
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Worth about $4.99.
+  Claim: https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway Sourc
+ es: gamerpower.
+URL:https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Bunnyhop expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-dave-the-diver-godzilla-content-pack@bip
+ olar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: DAVE THE DIVER- Godzilla Content Pack — Steam
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway S
+ ources: gamerpower.
+URL:https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-st
+ eam-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:DAVE THE DIVER- Godzilla Content Pack expires in 30 minutes on 
+ Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-dire-echo@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: Dire Echo — Itch.io
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Worth about $5.99.
+  Claim: https://www.gamerpower.com/open/dire-echo-itchio-giveaway Sources:
+  gamerpower.
+URL:https://www.gamerpower.com/open/dire-echo-itchio-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Dire Echo expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-nightbell@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: NIGHTBELL — Itch.io
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Worth about $3.99.
+  Claim: https://www.gamerpower.com/open/nightbell-itch-io-giveaway Sources
+ : gamerpower.
+URL:https://www.gamerpower.com/open/nightbell-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:NIGHTBELL expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-rulebound@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: Rulebound — Itch.io
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Worth about $6.99.
+  Claim: https://www.gamerpower.com/open/rulebound-itch-io-giveaway Sources
+ : gamerpower.
+URL:https://www.gamerpower.com/open/rulebound-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Rulebound expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-teach-my-little-sister-how-to-drive-play
+ test@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: Teach My Little Sister How To Drive Playtest — Steam
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-ke
+ y-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-pla
+ ytest-steam-key-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Teach My Little Sister How To Drive Playtest expires in 30 minu
+ tes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-other-world-of-warships-holiday-pack@bipolar70
+ 3.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225900Z
+DTEND:20261231T235900Z
+SUMMARY:Last chance: World of Warships: Holiday Pack — Other stores
+DESCRIPTION:Free offer expires 2026-12-31T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/world-of-warships-holiday-pack-giveaway Sources: game
+ rpower.
+URL:https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:World of Warships: Holiday Pack expires in 30 minutes on Other 
+ stores
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-other-dead-by-daylight-100k-bloodpoints@bipola
+ r703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225959Z
+DTEND:20261231T235959Z
+SUMMARY:Last chance: Dead by Daylight 100k Bloodpoints — Other stores
+DESCRIPTION:Free offer expires 2026-12-31T23:59:59.000Z. Claim: https://www
+ .gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway Source
+ s: gamerpower.
+URL:https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-g
+ iveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Dead by Daylight 100k Bloodpoints expires in 30 minutes on Othe
+ r stores
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-madness-inside@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20261231T225959Z
+DTEND:20261231T235959Z
+SUMMARY:Last chance: Madness Inside — Itch.io
+DESCRIPTION:Free offer expires 2026-12-31T23:59:59.000Z. Worth about $6.99.
+  Claim: https://www.gamerpower.com/open/madness-inside-itch-io-giveaway So
+ urces: gamerpower.
+URL:https://www.gamerpower.com/open/madness-inside-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Madness Inside expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-hotdog-killer@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270101T225900Z
+DTEND:20270101T235900Z
+SUMMARY:Last chance: Hotdog Killer — Itch.io
+DESCRIPTION:Free offer expires 2027-01-01T23:59:00.000Z. Worth about $3.50.
+  Claim: https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway Sou
+ rces: gamerpower.
+URL:https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Hotdog Killer expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-liminal-lane@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270101T225900Z
+DTEND:20270101T235900Z
+SUMMARY:Last chance: Liminal Lane — Itch.io
+DESCRIPTION:Free offer expires 2027-01-01T23:59:00.000Z. Worth about $1.99.
+  Claim: https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway Sour
+ ces: gamerpower.
+URL:https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Liminal Lane expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-liminal-space-holiday@bipolar703.github.i
+ o
+DTSTAMP:20261228T005045Z
+DTSTART:20270101T225900Z
+DTEND:20270101T235900Z
+SUMMARY:Last chance: Liminal Space Holiday — Itch.io
+DESCRIPTION:Free offer expires 2027-01-01T23:59:00.000Z. Worth about $3. Cl
+ aim: https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveawa
+ y Sources: gamerpower.
+URL:https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Liminal Space Holiday expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-sleep-demon@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270101T225900Z
+DTEND:20270101T235900Z
+SUMMARY:Last chance: Sleep Demon — Itch.io
+DESCRIPTION:Free offer expires 2027-01-01T23:59:00.000Z. Worth about $1.99.
+  Claim: https://www.gamerpower.com/open/sleep-demon-itchio-giveaway Source
+ s: gamerpower.
+URL:https://www.gamerpower.com/open/sleep-demon-itchio-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Sleep Demon expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-the-lost-painter@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270101T225900Z
+DTEND:20270101T235900Z
+SUMMARY:Last chance: The Lost Painter — Itch.io
+DESCRIPTION:Free offer expires 2027-01-01T23:59:00.000Z. Worth about $2.99.
+  Claim: https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway S
+ ources: gamerpower.
+URL:https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:The Lost Painter expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-together-after-dark@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270102T225900Z
+DTEND:20270102T235900Z
+SUMMARY:Last chance: Together After Dark — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-02T23:59:00.000Z. Worth about $2.99.
+  Claim: https://www.gamerpower.com/open/together-after-dark-epic-games-giv
+ eaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Together After Dark expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-courier-of-the-dead@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270103T225900Z
+DTEND:20270103T235900Z
+SUMMARY:Last chance: Courier of the Dead — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-03T23:59:00.000Z. Worth about $6.99.
+  Claim: https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giv
+ eaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Courier of the Dead expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-the-holiday-express@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270104T170000Z
+DTEND:20270104T180000Z
+SUMMARY:Last chance: The Holiday Express — Steam
+DESCRIPTION:Free offer expires 2027-01-04T18:00:00.000Z. Claim: https://sto
+ re.steampowered.com/app/222621 Sources: lootscraper.
+URL:https://store.steampowered.com/app/222621
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:The Holiday Express expires in 30 minutes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-train-sim-world-7-metrolink-holiday-trai
+ n-pack@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270104T170000Z
+DTEND:20270104T180000Z
+SUMMARY:Last chance: Train Sim World® 7 - Metrolink Holiday Train Pack —
+  Steam
+DESCRIPTION:Free offer expires 2027-01-04T18:00:00.000Z. Worth about €49.
+ 99. Claim: https://store.steampowered.com/app/4680240 Sources: lootscraper
+ \, gamerpower.
+URL:https://store.steampowered.com/app/4680240
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Train Sim World® 7 - Metrolink Holiday Train Pack expires in 3
+ 0 minutes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-train-simulator-classic-the-holiday-expr
+ ess@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270104T225900Z
+DTEND:20270104T235900Z
+SUMMARY:Last chance: Train Simulator Classic: The Holiday Express — Steam
+DESCRIPTION:Free offer expires 2027-01-04T23:59:00.000Z. Worth about $6.99.
+  Claim: https://www.gamerpower.com/open/train-simulator-classic-the-holida
+ y-express-steam-dlc-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/train-simulator-classic-the-holiday-exp
+ ress-steam-dlc-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Train Simulator Classic: The Holiday Express expires in 30 minu
+ tes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-easy-as-pi@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225900Z
+DTEND:20270105T235900Z
+SUMMARY:Last chance: Easy as Pi — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:00.000Z. Worth about $3.14.
+  Claim: https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway Source
+ s: gamerpower.
+URL:https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Easy as Pi expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-labyrinthine-dreams@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225900Z
+DTEND:20270105T235900Z
+SUMMARY:Last chance: Labyrinthine Dreams — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:00.000Z. Worth about $5. Cl
+ aim: https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway 
+ Sources: gamerpower.
+URL:https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Labyrinthine Dreams expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-maze-burrow@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225900Z
+DTEND:20270105T235900Z
+SUMMARY:Last chance: Maze Burrow — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:00.000Z. Worth about $2.99.
+  Claim: https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway Sourc
+ es: gamerpower.
+URL:https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Maze Burrow expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-what-happened-to-squad-7@bipolar703.githu
+ b.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225900Z
+DTEND:20270105T235900Z
+SUMMARY:Last chance: What Happened to Squad 7 — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:00.000Z. Worth about $1.99.
+  Claim: https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-g
+ iveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaw
+ ay
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:What Happened to Squad 7 expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-assassin-at-crimson-keep@bipolar703.githu
+ b.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225959Z
+DTEND:20270105T235959Z
+SUMMARY:Last chance: Assassin at Crimson Keep — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:59.000Z. Worth about $4.99.
+  Claim: https://www.gamerpower.com/open/assassin-at-crimson-keep Sources: 
+ gamerpower.
+URL:https://www.gamerpower.com/open/assassin-at-crimson-keep
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Assassin at Crimson Keep expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-itch-will-glow-the-wisp@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T225959Z
+DTEND:20270105T235959Z
+SUMMARY:Last chance: Will Glow the Wisp — Itch.io
+DESCRIPTION:Free offer expires 2027-01-05T23:59:59.000Z. Worth about $2.99.
+  Claim: https://www.gamerpower.com/open/will-glow-the-wisp-itchio Sources:
+  gamerpower.
+URL:https://www.gamerpower.com/open/will-glow-the-wisp-itchio
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Will Glow the Wisp expires in 30 minutes on Itch.io
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-bloodshed@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T230000Z
+DTEND:20270106T000000Z
+SUMMARY:Last chance: Bloodshed — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-06T00:00:00.000Z. Worth about €12.
+ 99. Claim: https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.
+ 8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S0
+ 1_FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced
+ -7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_C
+ RWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Bloodshed expires in 30 minutes on Amazon Prime Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-warhammer-40-000-space-marine-master-cr
+ afted-edition@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270105T230000Z
+DTEND:20270106T000000Z
+SUMMARY:Last chance: Warhammer 40\,000: Space Marine: Master Crafted Editio
+ n — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-06T00:00:00.000Z. Worth about €39.
+ 99. Claim: https://luna.amazon.com/claims/warhammer-40000-space-marine-mas
+ ter-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47cee
+ abab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEditio
+ n_S01_FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/warhammer-40000-space-marine-master-craf
+ ted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s
+ &ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FG
+ WP_CRWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Warhammer 40\,000: Space Marine: Master Crafted Edition expires
+  in 30 minutes on Amazon Prime Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-epic-extras@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270107T225900Z
+DTEND:20270107T235900Z
+SUMMARY:Last chance: Epic Extras — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-07T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/epic-extras-epic-games-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/epic-extras-epic-games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Epic Extras expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-warbreeds@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270107T230000Z
+DTEND:20270108T000000Z
+SUMMARY:Last chance: WarBreeds — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-08T00:00:00.000Z. Worth about €5.9
+ 9. Claim: https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.88
+ 6d058d-6e68-4f53-8e58-3044de3e6bb4?ingress=amzn&ref_=SM_WarBreeds_S01_FGWP
+ _CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/warbreeds-gog/dp/amzn1.pg.item.886d058d-
+ 6e68-4f53-8e58-3044de3e6bb4?ingress=amzn&ref_=SM_WarBreeds_S01_FGWP_CRWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:WarBreeds expires in 30 minutes on Amazon Prime Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-steam-path-of-exile-2-conquerors-of-wraeclast-
+ mystery-box@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270108T225900Z
+DTEND:20270108T235900Z
+SUMMARY:Last chance: Path of Exile 2: Conquerors of Wraeclast Mystery Box 
+ — Steam
+DESCRIPTION:Free offer expires 2027-01-08T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-p
+ c-ps5-xbox-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast
+ -mystery-box-pc-ps5-xbox-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Path of Exile 2: Conquerors of Wraeclast Mystery Box expires in
+  30 minutes on Steam
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-pinlody-midnight-gold@bipolar703.github.i
+ o
+DTSTAMP:20261228T005045Z
+DTSTART:20270109T225900Z
+DTEND:20270109T235900Z
+SUMMARY:Last chance: PInlody Midnight Gold — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-09T23:59:00.000Z. Worth about $4.99.
+  Claim: https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-g
+ iveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaw
+ ay
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:PInlody Midnight Gold expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-wondering-heart@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270109T225900Z
+DTEND:20270109T235900Z
+SUMMARY:Last chance: Wondering Heart — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-09T23:59:00.000Z. Worth about $4.99.
+  Claim: https://www.gamerpower.com/open/wondering-heart-epic-games-giveawa
+ y Sources: gamerpower.
+URL:https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Wondering Heart expires in 30 minutes on Epic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-two-skateboards-driving-simulator@bipolar
+ 703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270110T225900Z
+DTEND:20270110T235900Z
+SUMMARY:Last chance: Two Skateboards Driving Simulator — Epic Games Store
+DESCRIPTION:Free offer expires 2027-01-10T23:59:00.000Z. Worth about $1.79.
+  Claim: https://www.gamerpower.com/open/two-skateboards-driving-simulator-
+ epic-games-giveaway Sources: gamerpower.
+URL:https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-
+ games-giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Two Skateboards Driving Simulator expires in 30 minutes on Epic
+  Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-other-world-of-tanks-holiday-ops-bonus-code@bi
+ polar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270111T225900Z
+DTEND:20270111T235900Z
+SUMMARY:Last chance: World of Tanks Holiday Ops Bonus Code — Other stores
+DESCRIPTION:Free offer expires 2027-01-11T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway Source
+ s: gamerpower.
+URL:https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-g
+ iveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:World of Tanks Holiday Ops Bonus Code expires in 30 minutes on 
+ Other stores
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-abriss-build-to-destroy@bipolar703.gith
+ ub.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270112T230000Z
+DTEND:20270113T000000Z
+SUMMARY:Last chance: Abriss: Build to Destroy — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-13T00:00:00.000Z. Worth about €14.
+ 99. Claim: https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.468
+ 77bfd-86dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDe
+ stroy_S01_FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86
+ dc-444d-bd4e-6004abf76a9c?g=s&ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S0
+ 1_FGWP_CRWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Abriss: Build to Destroy expires in 30 minutes on Amazon Prime 
+ Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-the-coma-2b-catacomb@bipolar703.github.
+ io
+DTSTAMP:20261228T005045Z
+DTSTART:20270119T230000Z
+DTEND:20270120T000000Z
+SUMMARY:Last chance: The Coma 2B: Catacomb — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-20T00:00:00.000Z. Worth about €14.
+ 99. Claim: https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.
+ 08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCat
+ acomb_S01_FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1
+ -91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S0
+ 1_FGWP_CRWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:The Coma 2B: Catacomb expires in 30 minutes on Amazon Prime Gam
+ ing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-unrailed@bipolar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270124T230000Z
+DTEND:20270125T000000Z
+SUMMARY:Last chance: Unrailed! — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-01-25T00:00:00.000Z. Worth about €19.
+ 99. Claim: https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1
+ 658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_
+ FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-
+ 6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRW
+ N
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Unrailed! expires in 30 minutes on Amazon Prime Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-other-007-first-light-ops-radiant-outfit@bipol
+ ar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20270527T225900Z
+DTEND:20270527T235900Z
+SUMMARY:Last chance: 007 First Light: Ops Radiant Outfit — Other stores
+DESCRIPTION:Free offer expires 2027-05-27T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway Sourc
+ es: gamerpower.
+URL:https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-
+ giveaway
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:007 First Light: Ops Radiant Outfit expires in 30 minutes on Ot
+ her stores
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-other-crystal-saga-nova-free-gift-pack-keys@bi
+ polar703.github.io
+DTSTAMP:20261228T005045Z
+DTSTART:20280101T225900Z
+DTEND:20280101T235900Z
+SUMMARY:Last chance: Crystal Saga Nova: Free Gift Pack Keys — Other store
+ s
+DESCRIPTION:Free offer expires 2028-01-01T23:59:00.000Z. Claim: https://www
+ .gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys Sources: gamerp
+ ower.
+URL:https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Crystal Saga Nova: Free Gift Pack Keys expires in 30 minutes on
+  Other stores
+END:VALARM
+END:VEVENT
+END:VCALENDAR

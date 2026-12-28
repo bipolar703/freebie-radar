@@ -1,0 +1,30 @@
+{
+  "name": "freebie-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ad-free, open-source radar for free games and seasonal drops across Epic, Steam, GOG, Amazon and more.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "check": "node scripts/check-data.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "query": "node scripts/query.mjs",
+    "mcp": "node mcp/server.mjs",
+    "verify": "node scripts/check-data.mjs && node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "free-games",
+    "epic-games",
+    "pwa",
+    "mcp",
+    "lootscraper",
+    "gamerpower",
+    "foss",
+    "seasonal-drops"
+  ]
+}

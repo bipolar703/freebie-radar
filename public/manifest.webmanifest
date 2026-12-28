@@ -1,0 +1,37 @@
+{
+  "name": "Freebie Radar — free games & seasonal drops",
+  "short_name": "Freebie Radar",
+  "description": "Ad-free, open-source radar for live free games, DLC, loot and seasonal mystery drops across Epic, Steam, GOG, Amazon, itch.io and more.",
+  "id": "./",
+  "start_url": "./#drops",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "shopping", "utilities"],
+  "theme_color": "#121314",
+  "background_color": "#f1ecdf",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Live drops",
+      "short_name": "Live",
+      "description": "Free to keep right now",
+      "url": "./#drops",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Drop calendar",
+      "short_name": "Calendar",
+      "description": "Upcoming drops and deadlines",
+      "url": "./#alerts",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
