@@ -12,29 +12,29 @@ X-PUBLISHED-TTL:PT6H
 URL:https://bipolar703.github.io/freebie-radar/freebies.ics
 SOURCE:https://bipolar703.github.io/freebie-radar/
 BEGIN:VEVENT
-UID:freebie-radar-lastchance-epic-alien-isolation@bipolar703.github.io
-DTSTAMP:20261229T142814Z
-DTSTART:20261229T150000Z
-DTEND:20261229T160000Z
-SUMMARY:Last chance: Alien: Isolation — Epic Games Store
-DESCRIPTION:Free offer expires 2026-12-29T16:00:00.000Z. Worth about €39.
- 99. Claim: https://store.epicgames.com/en-US/p/alien-isolation Sources: ep
- ic-official\, lootscraper\, gamerpower.
-URL:https://store.epicgames.com/en-US/p/alien-isolation
+UID:freebie-radar-lastchance-epic-the-survivalists@bipolar703.github.io
+DTSTAMP:20261229T230040Z
+DTSTART:20261230T150000Z
+DTEND:20261230T160000Z
+SUMMARY:Last chance: The Survivalists — Epic Games Store
+DESCRIPTION:Free offer expires 2026-12-30T16:00:00.000Z. Worth about €24.
+ 99. Claim: https://store.epicgames.com/en-US/p/the-survivalists-a43bfc Sou
+ rces: epic-official\, lootscraper\, gamerpower.
+URL:https://store.epicgames.com/en-US/p/the-survivalists-a43bfc
 CATEGORIES:Freebie Radar,Deadline
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
-DESCRIPTION:Alien: Isolation expires in 30 minutes on Epic Games Store
+DESCRIPTION:The Survivalists expires in 30 minutes on Epic Games Store
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:freebie-radar-drop-epic-mystery-game-14-holiday-sale-2026@bipolar703.gi
+UID:freebie-radar-drop-epic-mystery-game-15-holiday-sale-2026@bipolar703.gi
  thub.io
-DTSTAMP:20261229T142814Z
-DTSTART:20261229T160000Z
-DTEND:20261229T170000Z
-SUMMARY:Free drop: Mystery Game 14 - Holiday Sale 2026 — Epic Games Store
+DTSTAMP:20261229T230040Z
+DTSTART:20261230T160000Z
+DTEND:20261230T170000Z
+SUMMARY:Free drop: Mystery Game 15 - Holiday Sale 2026 — Epic Games Store
 DESCRIPTION:New free drop on Epic Games Store. Claim: https://store.epicgam
  es.com/en-US/free-games Sources: epic-official.
 URL:https://store.epicgames.com/en-US/free-games
@@ -42,73 +42,13 @@ CATEGORIES:Freebie Radar,Drop
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:PT0S
-DESCRIPTION:Mystery Game 14 - Holiday Sale 2026 is now free on Epic Games S
+DESCRIPTION:Mystery Game 15 - Holiday Sale 2026 is now free on Epic Games S
  tore
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:freebie-radar-lastchance-steam-3on3-freestyle-10th-anniversary-memory-p
- ack-steam@bipolar703.github.io
-DTSTAMP:20261229T142814Z
-DTSTART:20261229T225900Z
-DTEND:20261229T235900Z
-SUMMARY:Last chance: 3on3 FreeStyle: 10th Anniversary Memory Pack Steam —
-  Steam
-DESCRIPTION:Free offer expires 2026-12-29T23:59:00.000Z. Claim: https://www
- .gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giv
- eaway Sources: gamerpower.
-URL:https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-
- pack-steam-giveaway
-CATEGORIES:Freebie Radar,Deadline
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT30M
-DESCRIPTION:3on3 FreeStyle: 10th Anniversary Memory Pack Steam expires in 3
- 0 minutes on Steam
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:freebie-radar-lastchance-epic-the-seven-enchantments@bipolar703.github.
- io
-DTSTAMP:20261229T142814Z
-DTSTART:20261229T225900Z
-DTEND:20261229T235900Z
-SUMMARY:Last chance: The Seven Enchantments — Epic Games Store
-DESCRIPTION:Free offer expires 2026-12-29T23:59:00.000Z. Worth about $9.99.
-  Claim: https://www.gamerpower.com/open/the-seven-enchantments-epic-games-
- giveaway Sources: gamerpower.
-URL:https://www.gamerpower.com/open/the-seven-enchantments-epic-games-givea
- way
-CATEGORIES:Freebie Radar,Deadline
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT30M
-DESCRIPTION:The Seven Enchantments expires in 30 minutes on Epic Games Stor
- e
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:freebie-radar-lastchance-epic-mystery-game-14-holiday-sale-2026@bipolar
- 703.github.io
-DTSTAMP:20261229T142814Z
-DTSTART:20261230T150000Z
-DTEND:20261230T160000Z
-SUMMARY:Last chance: Mystery Game 14 - Holiday Sale 2026 — Epic Games Sto
- re
-DESCRIPTION:Free offer expires 2026-12-30T16:00:00.000Z. Claim: https://sto
- re.epicgames.com/en-US/free-games Sources: epic-official.
-URL:https://store.epicgames.com/en-US/free-games
-CATEGORIES:Freebie Radar,Deadline
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT30M
-DESCRIPTION:Mystery Game 14 - Holiday Sale 2026 expires in 30 minutes on Ep
- ic Games Store
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-calico@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T150000Z
 DTEND:20261231T160000Z
 SUMMARY:Last chance: Calico — Epic Games Store
@@ -124,8 +64,27 @@ DESCRIPTION:Calico expires in 30 minutes on Epic Games Store
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:freebie-radar-lastchance-epic-mystery-game-15-holiday-sale-2026@bipolar
+ 703.github.io
+DTSTAMP:20261229T230040Z
+DTSTART:20261231T150000Z
+DTEND:20261231T160000Z
+SUMMARY:Last chance: Mystery Game 15 - Holiday Sale 2026 — Epic Games Sto
+ re
+DESCRIPTION:Free offer expires 2026-12-31T16:00:00.000Z. Claim: https://sto
+ re.epicgames.com/en-US/free-games Sources: epic-official.
+URL:https://store.epicgames.com/en-US/free-games
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Mystery Game 15 - Holiday Sale 2026 expires in 30 minutes on Ep
+ ic Games Store
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-bunnyhop@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: Bunnyhop — Epic Games Store
@@ -143,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-dave-the-diver-godzilla-content-pack@bip
  olar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: DAVE THE DIVER- Godzilla Content Pack — Steam
@@ -162,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-dire-echo@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: Dire Echo — Itch.io
@@ -179,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-nightbell@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: NIGHTBELL — Itch.io
@@ -196,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-rulebound@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: Rulebound — Itch.io
@@ -214,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-teach-my-little-sister-how-to-drive-play
  test@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: Teach My Little Sister How To Drive Playtest — Steam
@@ -234,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-other-world-of-warships-holiday-pack@bipolar70
  3.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225900Z
 DTEND:20261231T235900Z
 SUMMARY:Last chance: World of Warships: Holiday Pack — Other stores
@@ -253,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-other-dead-by-daylight-100k-bloodpoints@bipola
  r703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225959Z
 DTEND:20261231T235959Z
 SUMMARY:Last chance: Dead by Daylight 100k Bloodpoints — Other stores
@@ -272,7 +231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-madness-inside@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20261231T225959Z
 DTEND:20261231T235959Z
 SUMMARY:Last chance: Madness Inside — Itch.io
@@ -289,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-hotdog-killer@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270101T225900Z
 DTEND:20270101T235900Z
 SUMMARY:Last chance: Hotdog Killer — Itch.io
@@ -306,7 +265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-liminal-lane@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270101T225900Z
 DTEND:20270101T235900Z
 SUMMARY:Last chance: Liminal Lane — Itch.io
@@ -324,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-liminal-space-holiday@bipolar703.github.i
  o
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270101T225900Z
 DTEND:20270101T235900Z
 SUMMARY:Last chance: Liminal Space Holiday — Itch.io
@@ -341,7 +300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-sleep-demon@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270101T225900Z
 DTEND:20270101T235900Z
 SUMMARY:Last chance: Sleep Demon — Itch.io
@@ -358,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-the-lost-painter@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270101T225900Z
 DTEND:20270101T235900Z
 SUMMARY:Last chance: The Lost Painter — Itch.io
@@ -375,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-together-after-dark@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270102T225900Z
 DTEND:20270102T235900Z
 SUMMARY:Last chance: Together After Dark — Epic Games Store
@@ -392,7 +351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-courier-of-the-dead@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270103T225900Z
 DTEND:20270103T235900Z
 SUMMARY:Last chance: Courier of the Dead — Epic Games Store
@@ -409,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-the-holiday-express@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270104T170000Z
 DTEND:20270104T180000Z
 SUMMARY:Last chance: The Holiday Express — Steam
@@ -426,7 +385,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-train-sim-world-7-metrolink-holiday-trai
  n-pack@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270104T170000Z
 DTEND:20270104T180000Z
 SUMMARY:Last chance: Train Sim World® 7 - Metrolink Holiday Train Pack —
@@ -446,7 +405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-train-simulator-classic-the-holiday-expr
  ess@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270104T225900Z
 DTEND:20270104T235900Z
 SUMMARY:Last chance: Train Simulator Classic: The Holiday Express — Steam
@@ -465,7 +424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-easy-as-pi@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225900Z
 DTEND:20270105T235900Z
 SUMMARY:Last chance: Easy as Pi — Itch.io
@@ -482,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-labyrinthine-dreams@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225900Z
 DTEND:20270105T235900Z
 SUMMARY:Last chance: Labyrinthine Dreams — Itch.io
@@ -499,7 +458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-maze-burrow@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225900Z
 DTEND:20270105T235900Z
 SUMMARY:Last chance: Maze Burrow — Itch.io
@@ -517,7 +476,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-what-happened-to-squad-7@bipolar703.githu
  b.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225900Z
 DTEND:20270105T235900Z
 SUMMARY:Last chance: What Happened to Squad 7 — Itch.io
@@ -536,7 +495,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-assassin-at-crimson-keep@bipolar703.githu
  b.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225959Z
 DTEND:20270105T235959Z
 SUMMARY:Last chance: Assassin at Crimson Keep — Itch.io
@@ -553,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-itch-will-glow-the-wisp@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T225959Z
 DTEND:20270105T235959Z
 SUMMARY:Last chance: Will Glow the Wisp — Itch.io
@@ -570,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-bloodshed@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
 SUMMARY:Last chance: Bloodshed — Amazon Prime Gaming
@@ -591,7 +550,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-warhammer-40-000-space-marine-master-cr
  afted-edition@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
 SUMMARY:Last chance: Warhammer 40\,000: Space Marine: Master Crafted Editio
@@ -615,7 +574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-epic-extras@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270107T225900Z
 DTEND:20270107T235900Z
 SUMMARY:Last chance: Epic Extras — Epic Games Store
@@ -631,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-warbreeds@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270107T230000Z
 DTEND:20270108T000000Z
 SUMMARY:Last chance: WarBreeds — Amazon Prime Gaming
@@ -651,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-steam-path-of-exile-2-conquerors-of-wraeclast-
  mystery-box@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270108T225900Z
 DTEND:20270108T235900Z
 SUMMARY:Last chance: Path of Exile 2: Conquerors of Wraeclast Mystery Box 
@@ -672,7 +631,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-pinlody-midnight-gold@bipolar703.github.i
  o
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270109T225900Z
 DTEND:20270109T235900Z
 SUMMARY:Last chance: PInlody Midnight Gold — Epic Games Store
@@ -690,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-wondering-heart@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270109T225900Z
 DTEND:20270109T235900Z
 SUMMARY:Last chance: Wondering Heart — Epic Games Store
@@ -708,7 +667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-epic-two-skateboards-driving-simulator@bipolar
  703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270110T225900Z
 DTEND:20270110T235900Z
 SUMMARY:Last chance: Two Skateboards Driving Simulator — Epic Games Store
@@ -728,7 +687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-other-world-of-tanks-holiday-ops-bonus-code@bi
  polar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270111T225900Z
 DTEND:20270111T235900Z
 SUMMARY:Last chance: World of Tanks Holiday Ops Bonus Code — Other stores
@@ -746,9 +705,65 @@ DESCRIPTION:World of Tanks Holiday Ops Bonus Code expires in 30 minutes on
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:freebie-radar-lastchance-fab-animals-low-poly-animated-pack@bipolar703.
+ github.io
+DTSTAMP:20261229T230040Z
+DTSTART:20270112T135900Z
+DTEND:20270112T145900Z
+SUMMARY:Last chance: Animals - Low Poly Animated Pack — Fab
+DESCRIPTION:Free offer expires 2027-01-12T14:59:00.000Z. Claim: https://www
+ .fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3 Sources: lootscrape
+ r.
+URL:https://www.fab.com/listings/1be6641a-a71c-45eb-af56-98679efd50e3
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Animals - Low Poly Animated Pack expires in 30 minutes on Fab
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-fab-forest-strip-pcg-biome-generator@bipolar70
+ 3.github.io
+DTSTAMP:20261229T230040Z
+DTSTART:20270112T135900Z
+DTEND:20270112T145900Z
+SUMMARY:Last chance: Forest Strip - PCG Biome Generator — Fab
+DESCRIPTION:Free offer expires 2027-01-12T14:59:00.000Z. Claim: https://www
+ .fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa Sources: lootscrape
+ r.
+URL:https://www.fab.com/listings/473b11b3-12c7-463e-8627-c37c8b4a68aa
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Forest Strip - PCG Biome Generator expires in 30 minutes on Fab
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:freebie-radar-lastchance-fab-sandstorm-fx-storms-tornadoes-and-sand-eff
+ ects@bipolar703.github.io
+DTSTAMP:20261229T230040Z
+DTSTART:20270112T135900Z
+DTEND:20270112T145900Z
+SUMMARY:Last chance: Sandstorm FX | Storms\, Tornadoes & Sand Effects — F
+ ab
+DESCRIPTION:Free offer expires 2027-01-12T14:59:00.000Z. Claim: https://www
+ .fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8 Sources: lootscrape
+ r.
+URL:https://www.fab.com/listings/707760fe-c844-477b-8463-bab6230d9bd8
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Sandstorm FX | Storms\, Tornadoes & Sand Effects expires in 30 
+ minutes on Fab
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-abriss-build-to-destroy@bipolar703.gith
  ub.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270112T230000Z
 DTEND:20270113T000000Z
 SUMMARY:Last chance: Abriss: Build to Destroy — Amazon Prime Gaming
@@ -770,7 +785,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-the-coma-2b-catacomb@bipolar703.github.
  io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:Last chance: The Coma 2B: Catacomb — Amazon Prime Gaming
@@ -791,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-amazon-unrailed@bipolar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270124T230000Z
 DTEND:20270125T000000Z
 SUMMARY:Last chance: Unrailed! — Amazon Prime Gaming
@@ -810,9 +825,31 @@ DESCRIPTION:Unrailed! expires in 30 minutes on Amazon Prime Gaming
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:freebie-radar-lastchance-amazon-construction-simulator-3@bipolar703.git
+ hub.io
+DTSTAMP:20261229T230040Z
+DTSTART:20270131T230000Z
+DTEND:20270201T000000Z
+SUMMARY:Last chance: Construction Simulator 3 — Amazon Prime Gaming
+DESCRIPTION:Free offer expires 2027-02-01T00:00:00.000Z. Worth about €14.
+ 99. Claim: https://luna.amazon.com/claims/construction-simulator-3-gog/dp/
+ amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=S
+ M_ConstructionSimulator3_S01_FGWP_CRWN Sources: lootscraper.
+URL:https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg
+ .item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_Constr
+ uctionSimulator3_S01_FGWP_CRWN
+CATEGORIES:Freebie Radar,Deadline
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Construction Simulator 3 expires in 30 minutes on Amazon Prime 
+ Gaming
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:freebie-radar-lastchance-other-007-first-light-ops-radiant-outfit@bipol
  ar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20270527T225900Z
 DTEND:20270527T235900Z
 SUMMARY:Last chance: 007 First Light: Ops Radiant Outfit — Other stores
@@ -832,7 +869,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:freebie-radar-lastchance-other-crystal-saga-nova-free-gift-pack-keys@bi
  polar703.github.io
-DTSTAMP:20261229T142814Z
+DTSTAMP:20261229T230040Z
 DTSTART:20280101T225900Z
 DTEND:20280101T235900Z
 SUMMARY:Last chance: Crystal Saga Nova: Free Gift Pack Keys — Other store
