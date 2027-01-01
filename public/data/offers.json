@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:06:04.682Z",
+  "generatedAt": "2027-01-01T05:08:04.176Z",
   "siteUrl": "https://bipolar703.github.io/freebie-radar/",
   "project": {
     "name": "Freebie Radar",
@@ -10,16 +10,16 @@
     "unaffiliated": true
   },
   "season": {
-    "id": "winter-2026",
+    "id": "winter-2027",
     "kind": "winter",
-    "label": "Holiday Drop Season 2026",
+    "label": "Holiday Drop Season 2027",
     "shortLabel": "Holiday drops",
     "kicker": "'TIS THE SEASON FOR FREE",
     "tagline": "Daily mystery drops, holiday freebies and limited-time giveaways across every store.",
     "isHolidaySeason": true,
-    "generatedFor": "2026-12-31",
-    "seasonalCount": 16,
-    "liveSeasonalCount": 16,
+    "generatedFor": "2027-01-01",
+    "seasonalCount": 14,
+    "liveSeasonalCount": 14,
     "mysteryCount": 1,
     "liveMysteryCount": 1,
     "upcomingMysteryCount": 0,
@@ -28,20 +28,20 @@
     "nextDrop": null
   },
   "stats": {
-    "total": 57,
-    "live": 57,
+    "total": 50,
+    "live": 50,
     "upcoming": 0,
     "expired": 0,
-    "endingSoon": 8,
+    "endingSoon": 5,
     "mysteryLive": 1,
-    "liveWorthUsd": 249.15,
+    "liveWorthUsd": 227.19,
     "stores": {
-      "epic": 9,
-      "steam": 8,
-      "itch": 15,
-      "other": 7,
+      "itch": 12,
       "gog": 1,
+      "epic": 8,
+      "steam": 7,
       "amazon": 7,
+      "other": 5,
       "fab": 3,
       "indiegala": 6,
       "mobile": 1
@@ -52,7 +52,7 @@
     "sourcesOk": 11,
     "sourcesTotal": 11,
     "staleSources": [],
-    "previousGeneratedAt": "2026-12-31T13:50:19.616Z"
+    "previousGeneratedAt": "2026-12-31T23:06:04.682Z"
   },
   "sources": [
     {
@@ -64,32 +64,58 @@
       "stale": false,
       "count": 1,
       "reused": 0,
-      "durationMs": 200,
+      "durationMs": 145,
       "error": null
     },
     {
-      "id": "lootscraper:epic_game_ios",
-      "name": "LootScraper · Epic Games · iOS",
+      "id": "lootscraper:amazon_game",
+      "name": "LootScraper · Amazon Games",
       "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_epic_game_ios.xml",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_amazon_game.xml",
+      "ok": true,
+      "stale": false,
+      "count": 7,
+      "reused": 0,
+      "durationMs": 622,
+      "error": null,
+      "feedUpdatedAt": "2026-12-29T19:00:30.050Z"
+    },
+    {
+      "id": "lootscraper:epic_game_android",
+      "name": "LootScraper · Epic Games · Android",
+      "kind": "curated",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_epic_game_android.xml",
       "ok": true,
       "stale": false,
       "count": 1,
       "reused": 0,
-      "durationMs": 581,
+      "durationMs": 629,
       "error": null,
-      "feedUpdatedAt": "2026-12-31T16:35:30.308Z"
+      "feedUpdatedAt": "2026-12-31T16:35:06.704Z"
     },
     {
-      "id": "lootscraper:humble_game",
-      "name": "LootScraper · Humble Games",
+      "id": "lootscraper:steam_loot",
+      "name": "LootScraper · Steam · Loot & DLC",
       "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_humble_game.xml",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_steam_loot.xml",
+      "ok": true,
+      "stale": false,
+      "count": 2,
+      "reused": 0,
+      "durationMs": 629,
+      "error": null,
+      "feedUpdatedAt": "2026-12-17T19:02:17.072Z"
+    },
+    {
+      "id": "lootscraper:steam_game",
+      "name": "LootScraper · Steam · Games",
+      "kind": "curated",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_steam_game.xml",
       "ok": true,
       "stale": false,
       "count": 0,
       "reused": 0,
-      "durationMs": 580,
+      "durationMs": 632,
       "error": null,
       "feedUpdatedAt": "1970-01-01T00:00:00.000Z"
     },
@@ -102,61 +128,9 @@
       "stale": false,
       "count": 1,
       "reused": 0,
-      "durationMs": 593,
+      "durationMs": 636,
       "error": null,
       "feedUpdatedAt": "2026-12-31T16:05:03.483Z"
-    },
-    {
-      "id": "lootscraper:steam_loot",
-      "name": "LootScraper · Steam · Loot & DLC",
-      "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_steam_loot.xml",
-      "ok": true,
-      "stale": false,
-      "count": 2,
-      "reused": 0,
-      "durationMs": 587,
-      "error": null,
-      "feedUpdatedAt": "2026-12-17T19:02:17.072Z"
-    },
-    {
-      "id": "lootscraper:epic_game_android",
-      "name": "LootScraper · Epic Games · Android",
-      "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_epic_game_android.xml",
-      "ok": true,
-      "stale": false,
-      "count": 1,
-      "reused": 0,
-      "durationMs": 593,
-      "error": null,
-      "feedUpdatedAt": "2026-12-31T16:35:06.704Z"
-    },
-    {
-      "id": "lootscraper:amazon_game",
-      "name": "LootScraper · Amazon Games",
-      "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_amazon_game.xml",
-      "ok": true,
-      "stale": false,
-      "count": 7,
-      "reused": 0,
-      "durationMs": 590,
-      "error": null,
-      "feedUpdatedAt": "2026-12-29T19:00:30.050Z"
-    },
-    {
-      "id": "lootscraper:fab_asset",
-      "name": "LootScraper · Fab · Assets",
-      "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_fab_asset.xml",
-      "ok": true,
-      "stale": false,
-      "count": 3,
-      "reused": 0,
-      "durationMs": 588,
-      "error": null,
-      "feedUpdatedAt": "2026-12-29T15:15:08.574Z"
     },
     {
       "id": "lootscraper:gog_game",
@@ -167,22 +141,48 @@
       "stale": false,
       "count": 0,
       "reused": 0,
-      "durationMs": 594,
+      "durationMs": 642,
       "error": null,
       "feedUpdatedAt": "1970-01-01T00:00:00.000Z"
     },
     {
-      "id": "lootscraper:steam_game",
-      "name": "LootScraper · Steam · Games",
+      "id": "lootscraper:humble_game",
+      "name": "LootScraper · Humble Games",
       "kind": "curated",
-      "url": "https://feed.eikowagenknecht.com/lootscraper_steam_game.xml",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_humble_game.xml",
       "ok": true,
       "stale": false,
       "count": 0,
       "reused": 0,
-      "durationMs": 611,
+      "durationMs": 647,
       "error": null,
       "feedUpdatedAt": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "lootscraper:epic_game_ios",
+      "name": "LootScraper · Epic Games · iOS",
+      "kind": "curated",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_epic_game_ios.xml",
+      "ok": true,
+      "stale": false,
+      "count": 1,
+      "reused": 0,
+      "durationMs": 657,
+      "error": null,
+      "feedUpdatedAt": "2026-12-31T16:35:30.308Z"
+    },
+    {
+      "id": "lootscraper:fab_asset",
+      "name": "LootScraper · Fab · Assets",
+      "kind": "curated",
+      "url": "https://feed.eikowagenknecht.com/lootscraper_fab_asset.xml",
+      "ok": true,
+      "stale": false,
+      "count": 3,
+      "reused": 0,
+      "durationMs": 663,
+      "error": null,
+      "feedUpdatedAt": "2026-12-29T15:15:08.574Z"
     },
     {
       "id": "gamerpower",
@@ -191,9 +191,9 @@
       "url": "https://www.gamerpower.com/api/giveaways",
       "ok": true,
       "stale": false,
-      "count": 46,
+      "count": 39,
       "reused": 0,
-      "durationMs": 144,
+      "durationMs": 117,
       "error": null
     }
   ],
@@ -204,439 +204,6 @@
     "note": "Freebie Radar is an independent project, not affiliated with Epic Games, any storefront, LootScraper or GamerPower. Always confirm the offer on the store page before claiming."
   },
   "offers": [
-    {
-      "id": "epic-bunnyhop",
-      "title": "Bunnyhop",
-      "normalizedTitle": "bunnyhop",
-      "store": "epic",
-      "storeLabel": "Epic Games Store",
-      "type": "game",
-      "typeLabel": "Game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2026-12-14T17:50:51.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
-      "instructions": "1. Click the button to visit the giveaway page. 2. Login into your Epic Games Store account. 3. Click the button to add the game to your library",
-      "worth": {
-        "amount": 4.99,
-        "currency": "USD",
-        "label": "$4.99"
-      },
-      "worthUsd": 4.99,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": true,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3886",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-          "ref": "3886",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "steam-dave-the-diver-godzilla-content-pack",
-      "title": "DAVE THE DIVER- Godzilla Content Pack",
-      "normalizedTitle": "dave the diver godzilla content pack",
-      "store": "steam",
-      "storeLabel": "Steam",
-      "type": "dlc",
-      "typeLabel": "DLC",
-      "platforms": [
-        "PC",
-        "Steam"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2025-06-28T01:57:48.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/dave-the-diver-godzilla-content-pack-steam-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/dave-the-diver-godzilla-content-pack-steam-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/664f58a123dcd.jpg",
-      "description": "Grab your free Godzilla DLC for DAVE THE DIVER on Steam! DAVE THE DIVER - Godzilla Content Pack is a time-limited free DLC, only available until December 31, 2026. Please note the base game DAVE THE DIVER is required to enjoy this content.",
-      "instructions": "1. Click the \"Get Loot\" button to visit the giveaway page. 2. Download this DLC directly via Steam before the offer expires. 3. Don´t forget to install the base game.",
-      "worth": {
-        "amount": null,
-        "currency": null,
-        "label": null
-      },
-      "worthUsd": null,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:2856",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/dave-the-diver-godzilla-content-pack-steam-giveaway",
-          "ref": "2856",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "itch-dire-echo",
-      "title": "Dire Echo",
-      "normalizedTitle": "dire echo",
-      "store": "itch",
-      "storeLabel": "Itch.io",
-      "type": "game",
-      "typeLabel": "Game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2026-12-23T14:53:19.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-      "description": "Explore deep space with this giveaway. Get Dire Echo for free on itch.io, a 3d sci-fi first-person exploration game featuring impressive visuals.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page. 2. Click the button \"Download or Claim\" before the offer expires. 3. Login into your itch.io account to access the game.",
-      "worth": {
-        "amount": 5.99,
-        "currency": "USD",
-        "label": "$5.99"
-      },
-      "worthUsd": 5.99,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3676",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
-          "ref": "3676",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "itch-nightbell",
-      "title": "NIGHTBELL",
-      "normalizedTitle": "nightbell",
-      "store": "itch",
-      "storeLabel": "Itch.io",
-      "type": "game",
-      "typeLabel": "Game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2026-12-23T15:49:40.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-      "description": "Download NIGHTBELL for free on Itch.io until December 31 2026. NIGHTBELL is a 3d first person game with a creepy atmosphere. Check it out.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page. 2. Click the button \"Download or Claim\" before the offer expires. 3. Login into your itch.io account to access the game.",
-      "worth": {
-        "amount": 3.99,
-        "currency": "USD",
-        "label": "$3.99"
-      },
-      "worthUsd": 3.99,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3697",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-          "ref": "3697",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "itch-rulebound",
-      "title": "Rulebound",
-      "normalizedTitle": "rulebound",
-      "store": "itch",
-      "storeLabel": "Itch.io",
-      "type": "game",
-      "typeLabel": "Game",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2026-11-27T18:10:28.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page. 2. Click the button \"Download or Claim\" before the offer expires. 3. Login into your itch.io account to access the game.",
-      "worth": {
-        "amount": 6.99,
-        "currency": "USD",
-        "label": "$6.99"
-      },
-      "worthUsd": 6.99,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3861",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
-          "ref": "3861",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "other-world-of-warships-holiday-pack",
-      "title": "World of Warships: Holiday Pack",
-      "normalizedTitle": "world of warships holiday pack",
-      "store": "other",
-      "storeLabel": "Other stores",
-      "type": "dlc",
-      "typeLabel": "DLC",
-      "platforms": [
-        "PC"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:00.000Z",
-      "discoveredAt": "2026-12-03T11:36:51.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/world-of-warships-holiday-pack-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119aa3241db.jpg",
-      "description": "Celebrate the holiday season with a free Tier IX warship of your choice, a bonus bundle and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever. New players only!",
-      "instructions": "1. Click the button to visit the World of Warships page. 2. Click the \"Play Free On PC\" and enter the required information in the registration field. 3. Start the game, the rewards will be delivered to your port if you followed our link.",
-      "worth": {
-        "amount": null,
-        "currency": null,
-        "label": null
-      },
-      "worthUsd": null,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": true,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3871",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/world-of-warships-holiday-pack-giveaway",
-          "ref": "3871",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "other-dead-by-daylight-100k-bloodpoints",
-      "title": "Dead by Daylight 100k Bloodpoints",
-      "normalizedTitle": "dead by daylight 100k bloodpoints",
-      "store": "other",
-      "storeLabel": "Other stores",
-      "type": "dlc",
-      "typeLabel": "DLC",
-      "platforms": [
-        "PC"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:59.000Z",
-      "discoveredAt": "2026-10-30T14:26:20.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/dead-by-daylight-100k-bloodpoints-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/62ab8480b0e8f.jpg",
-      "description": "Grab your free Dead by Daylight 100k Bloodpoints Key and unlock 100.000 Bloodpoints (in-game currency)! Please note that 10 ARP (Arena Rewards Points) are required to claim this key.",
-      "instructions": "1. Click the button to visit the giveaway page. 2. Log in or register to your free Alienware Arena account. 3. Click the button to unlock your key and follow the giveaway instructions.",
-      "worth": {
-        "amount": null,
-        "currency": null,
-        "label": null
-      },
-      "worthUsd": null,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:1546",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/dead-by-daylight-100k-bloodpoints-key-giveaway",
-          "ref": "1546",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
-    {
-      "id": "itch-madness-inside",
-      "title": "Madness Inside",
-      "normalizedTitle": "madness inside",
-      "store": "itch",
-      "storeLabel": "Itch.io",
-      "type": "game",
-      "typeLabel": "Game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "platformGroups": [
-        "pc"
-      ],
-      "isMobile": false,
-      "status": "live",
-      "startsAt": null,
-      "endsAt": "2026-12-31T23:59:59.000Z",
-      "discoveredAt": "2026-12-23T09:03:43.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
-      "claimUrl": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
-      "claimVia": "aggregator",
-      "detailsUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-      "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page. 2. Click the button \"Download or Claim\" before the offer expires. 3. Login into your itch.io account to access the game.",
-      "worth": {
-        "amount": 6.99,
-        "currency": "USD",
-        "label": "$6.99"
-      },
-      "worthUsd": 6.99,
-      "genres": [],
-      "rating": null,
-      "isMystery": false,
-      "isSeasonal": false,
-      "dropWindowHours": null,
-      "isFlash": false,
-      "confidence": "aggregator",
-      "sourceRef": "gamerpower:3096",
-      "sources": [
-        {
-          "sourceId": "gamerpower",
-          "name": "GamerPower",
-          "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
-          "ref": "3096",
-          "feed": null
-        }
-      ],
-      "sourceIds": [
-        "gamerpower"
-      ]
-    },
     {
       "id": "itch-hotdog-killer",
       "title": "Hotdog Killer",
@@ -657,7 +224,7 @@
       "startsAt": null,
       "endsAt": "2027-01-01T23:59:00.000Z",
       "discoveredAt": "2026-12-25T09:37:18.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
@@ -712,7 +279,7 @@
       "startsAt": null,
       "endsAt": "2027-01-01T23:59:00.000Z",
       "discoveredAt": "2026-12-23T14:20:40.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
@@ -767,7 +334,7 @@
       "startsAt": null,
       "endsAt": "2027-01-01T23:59:00.000Z",
       "discoveredAt": "2026-12-23T09:13:46.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
@@ -822,7 +389,7 @@
       "startsAt": null,
       "endsAt": "2027-01-01T23:59:00.000Z",
       "discoveredAt": "2026-07-01T20:24:19.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
@@ -877,7 +444,7 @@
       "startsAt": null,
       "endsAt": "2027-01-01T23:59:00.000Z",
       "discoveredAt": "2026-12-23T08:07:10.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
@@ -931,7 +498,7 @@
       "startsAt": null,
       "endsAt": "2027-01-02T23:59:00.000Z",
       "discoveredAt": "2026-12-30T09:12:17.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/annas-quest-gog-giveaway",
@@ -985,7 +552,7 @@
       "startsAt": null,
       "endsAt": "2027-01-02T23:59:00.000Z",
       "discoveredAt": "2026-12-25T21:16:39.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
@@ -1039,7 +606,7 @@
       "startsAt": null,
       "endsAt": "2027-01-03T23:59:00.000Z",
       "discoveredAt": "2026-12-15T18:42:05.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
@@ -1210,7 +777,7 @@
       "startsAt": null,
       "endsAt": "2027-01-04T23:59:00.000Z",
       "discoveredAt": "2026-12-17T13:51:53.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
@@ -1264,7 +831,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:00.000Z",
       "discoveredAt": "2026-12-23T09:42:34.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
@@ -1318,7 +885,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:00.000Z",
       "discoveredAt": "2026-12-25T09:37:18.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
@@ -1373,7 +940,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:00.000Z",
       "discoveredAt": "2026-12-23T08:01:47.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
@@ -1427,7 +994,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:00.000Z",
       "discoveredAt": "2026-12-25T08:37:00.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
@@ -1482,7 +1049,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:59.000Z",
       "discoveredAt": "2026-12-23T09:20:43.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
@@ -1537,7 +1104,7 @@
       "startsAt": null,
       "endsAt": "2027-01-05T23:59:59.000Z",
       "discoveredAt": "2026-12-11T10:38:44.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
@@ -1854,7 +1421,7 @@
       "startsAt": null,
       "endsAt": "2027-01-07T23:59:00.000Z",
       "discoveredAt": "2026-12-17T13:08:57.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/epic-extras-epic-games-giveaway",
@@ -1967,7 +1534,7 @@
       "startsAt": null,
       "endsAt": "2027-01-08T23:59:00.000Z",
       "discoveredAt": "2026-12-25T19:57:38.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
@@ -2021,7 +1588,7 @@
       "startsAt": null,
       "endsAt": "2027-01-09T23:59:00.000Z",
       "discoveredAt": "2026-12-09T20:59:19.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
@@ -2075,7 +1642,7 @@
       "startsAt": null,
       "endsAt": "2027-01-09T23:59:00.000Z",
       "discoveredAt": "2026-12-09T20:50:37.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
@@ -2129,7 +1696,7 @@
       "startsAt": null,
       "endsAt": "2027-01-10T23:59:00.000Z",
       "discoveredAt": "2026-12-27T18:24:52.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
@@ -2182,7 +1749,7 @@
       "startsAt": null,
       "endsAt": "2027-01-11T23:59:00.000Z",
       "discoveredAt": "2026-12-09T14:05:51.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/world-of-tanks-holiday-ops-bonus-code-giveaway",
@@ -2624,7 +2191,7 @@
       "startsAt": null,
       "endsAt": "2027-05-27T23:59:00.000Z",
       "discoveredAt": "2026-05-27T12:27:07.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/007-first-light-ops-radiant-outfit-key-giveaway",
@@ -2659,6 +2226,61 @@
       ]
     },
     {
+      "id": "itch-madness-inside",
+      "title": "Madness Inside",
+      "normalizedTitle": "madness inside",
+      "store": "itch",
+      "storeLabel": "Itch.io",
+      "type": "game",
+      "typeLabel": "Game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "platformGroups": [
+        "pc"
+      ],
+      "isMobile": false,
+      "status": "live",
+      "startsAt": null,
+      "endsAt": "2027-12-31T23:59:59.000Z",
+      "discoveredAt": "2026-12-23T09:03:43.000Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
+      "claimUrl": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+      "claimVia": "aggregator",
+      "detailsUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page. 2. Click the button \"Download or Claim\" before the offer expires. 3. Login into your itch.io account to access the game.",
+      "worth": {
+        "amount": 6.99,
+        "currency": "USD",
+        "label": "$6.99"
+      },
+      "worthUsd": 6.99,
+      "genres": [],
+      "rating": null,
+      "isMystery": false,
+      "isSeasonal": false,
+      "dropWindowHours": null,
+      "isFlash": false,
+      "confidence": "aggregator",
+      "sourceRef": "gamerpower:3096",
+      "sources": [
+        {
+          "sourceId": "gamerpower",
+          "name": "GamerPower",
+          "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+          "ref": "3096",
+          "feed": null
+        }
+      ],
+      "sourceIds": [
+        "gamerpower"
+      ]
+    },
+    {
       "id": "other-crystal-saga-nova-free-gift-pack-keys",
       "title": "Crystal Saga Nova: Free Gift Pack Keys",
       "normalizedTitle": "crystal saga nova free gift pack keys",
@@ -2677,7 +2299,7 @@
       "startsAt": null,
       "endsAt": "2028-01-01T23:59:00.000Z",
       "discoveredAt": "2026-06-23T12:28:17.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/crystal-saga-nova-free-gift-pack-keys",
@@ -2731,7 +2353,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-10-26T11:04:23.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
@@ -2785,7 +2407,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-09-25T13:41:01.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
@@ -2839,7 +2461,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-10-06T10:44:38.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/everwind-aw-51-pack-steam-key-giveaway",
@@ -2893,7 +2515,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-12-25T08:36:43.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/exit-limbo-opening-pc",
@@ -2946,7 +2568,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-11-10T13:29:13.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
@@ -3000,7 +2622,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-10-19T11:58:10.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/last-room-pc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
@@ -3054,7 +2676,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-10-30T13:33:46.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
@@ -3108,7 +2730,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-11-27T08:53:52.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
@@ -3162,7 +2784,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-09-21T12:46:10.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/ride-6-welcome-bikes-pack-steam-key-giveaway",
@@ -3216,7 +2838,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-10-05T14:55:52.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/scallywags-playtest-steam-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/scallywags-playtest-steam-key-giveaway",
@@ -3273,7 +2895,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-09-29T08:20:56.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/the-witcher-3-wild-hunt-remastered-scarlet-crest-armor-giveaway",
@@ -3334,7 +2956,7 @@
       "startsAt": null,
       "endsAt": null,
       "discoveredAt": "2026-09-23T13:46:52.000Z",
-      "updatedAt": "2026-12-31T23:06:04.682Z",
+      "updatedAt": "2027-01-01T05:08:04.176Z",
       "claimUrl": "https://www.gamerpower.com/open/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
       "claimVia": "aggregator",
       "detailsUrl": "https://www.gamerpower.com/warframe-igaro-syandana-and-ice-colour-picker-pack-key-giveaway",
